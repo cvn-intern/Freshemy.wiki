@@ -4,7 +4,7 @@
 
 User can recover password here.
 
-## **Enrolled courses**
+## **Forget password**
 
 | **Site position** | Login -> Forget password |
 | --- | --- |
