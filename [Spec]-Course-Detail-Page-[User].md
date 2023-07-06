@@ -1,4 +1,4 @@
-# **COURSE DETAIL - USER PAGE**
+# **COURSE DETAIL PAGE [USER]**
 
 ## **Summary**
 
@@ -6,8 +6,7 @@
 - User can watch sections, lessons of each section, see comment of course
 - User can get course, vote, or go to watch video page
 
-
-## **Enrolled courses**
+## **COURSE DETAIL PAGE [USER]**
 
 | **Site position** | Homepage -> Course detail |
 | --- | --- |
