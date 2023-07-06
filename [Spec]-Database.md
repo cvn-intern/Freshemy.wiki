@@ -11,15 +11,15 @@ The database is used to store all Freshemy data. More specifically, the database
 - courses
 - courses\_categories
 - sections
-- lessions
+- lessons
 
 **Database Management System (DBMS)**
 
-Freshemy use MySql to storeand management data.
+Freshemy uses MySql to store and management data.
 
 - MySql is a SQL DBMS
 - MySql is a relational database
-- MySql stores data entity with tables and records
+- MySql stores data entities with tables and records
 
 **Data items**
 
@@ -35,7 +35,7 @@ Freshemy use MySql to storeand management data.
 | **created\_at** | **Day of creating account** | **date** |
 | **update\_at** | **Update's day inf like:password** | **date** |
 | **url\_avatar** | **Url of avatar** | **varchar(100)** |
-| **description** | **User's description. This field default is blank. User's can write this when create account.** | **text** |
+| **description** | **User's description. This field default is blank. Users can write this when creating account.** | **text** |
 
 **Rating**
 
@@ -75,7 +75,7 @@ Freshemy use MySql to storeand management data.
 | **description** | **More detail about this course** | **text** |
 | **is\_delete** | **Var to show soft delete** | **boolean**** - soft delete (1)****- default (0)** |
 | **status** | **Status of course** | **boolean**** - Coursefinish (1)****- Updating (0)** |
-| **is\_publish** | **Publish for everyone (1), private (0)** | **boolean** |
+| **is\_publish** | **Publish for every one (1), private (0)** | **boolean** |
 | **created\_at** | **Day of creating this course** | **date** |
 | **updated\_at** | **Day of update this course** | **date** |
 
