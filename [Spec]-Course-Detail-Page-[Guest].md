@@ -8,7 +8,7 @@
 - Guest can get course
 
 
-## **Signup Page**
+## **Course Detail Page [Guest]**
 
 | **Site position** | Homepage -> Course detail |
 | --- | --- |
