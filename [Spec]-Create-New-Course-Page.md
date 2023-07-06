@@ -8,7 +8,7 @@ Users who have already been logged in can create a new course and upload the man
 
 | **Site position** | Homepage > My course -> Create Course |
 | --- | --- |
-| **Screen** |![Create New Course](https://github.com/cvn-intern/Freshemy/assets/70811800/2755df3e-65e1-4432-968a-00e912fb8429) |
+| **Screen** |![Create New Course](https://github.com/cvn-intern/Freshemy/assets/70811800/653cf24c-3d1f-4eb8-9b69-dfb1061c978f) |
 | **Word Management** ||
 
 ## **Item descriptions**
@@ -23,6 +23,7 @@ Users who have already been logged in can create a new course and upload the man
 - Item-8: Button cancel
 - Item-9: Options of drop down category
 - Item-10: Options of drop down status
+- Item-11: Text summary's error
 
 ## **Operations**
 - Users click on item-1 to upload photos from the computer to the system
@@ -38,4 +39,7 @@ Users who have already been logged in can create a new course and upload the man
 ## **Error**
 
 | **Error code** | **Error Message** | **Occur Condition** | **Note** |
-| --- | --- | --- | --- |
+| CREATE_COURSE_001 | Title is required | When a user creates a new course without entering a title. | New error message |
+| CREATE_COURSE_002 | Description is required | When a user creates a new course without entering a description. | New error message |
+| CREATE_COURSE_003 | Summary is required | When a user creates a new course without entering a summary. | New error message |
+| CREATE_COURSE_004 | Catefgory is required | When a user creates a new course without choosing category. | New error message |
