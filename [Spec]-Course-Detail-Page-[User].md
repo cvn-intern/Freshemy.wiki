@@ -6,7 +6,7 @@
 - User can watch sections, lessons of each section, see comment of course
 - User can get course, vote, or go to watch video page
 
-## **COURSE DETAIL PAGE [USER]**
+## **Course Detail Page [User]**
 
 | **Site position** | Homepage -> Course detail |
 | --- | --- |
