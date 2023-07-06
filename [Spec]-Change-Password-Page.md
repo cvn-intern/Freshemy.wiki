@@ -4,7 +4,7 @@
 
 Users can change their password here
 
-## **Change PasswordPage**
+## **Change Password Page**
 
 | **Site position** | Header -> Change password |
 | --- | --- |
