@@ -1,6 +1,6 @@
-**Database**
+# **Database**
 
-**Purpose**
+## **Purpose**
 
 The database is used to store all Freshemy data. More specifically, the database stores the following entity:
 
@@ -13,7 +13,7 @@ The database is used to store all Freshemy data. More specifically, the database
 - sections
 - lessons
 
-**Database Management System (DBMS)**
+## **Database Management System (DBMS)**
 
 Freshemy uses MySql to store and management data.
 
@@ -21,9 +21,9 @@ Freshemy uses MySql to store and management data.
 - MySql is a relational database
 - MySql stores data entities with tables and records
 
-**Data items**
+## **Data items**
 
-- **User**
+### **User**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ Freshemy uses MySql to store and management data.
 | **url\_avatar** | **Url of avatar** | **varchar(100)** |
 | **description** | **User's description. This field default is blank. Users can write this when creating account.** | **text** |
 
-**Rating**
+### **Rating**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ Freshemy uses MySql to store and management data.
 | **content** | **Comment about this course** | **text** |
 | **created\_at** | **Day of create this rating** | **date** |
 
-**Enrolled**
+### **Enrolled**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
@@ -56,14 +56,14 @@ Freshemy uses MySql to store and management data.
 | **course\_id (FK)** | **Course id was enrolled** | **int** |
 | **created\_at** | **Day when user was enrolled** | **int** |
 
-**Categories**
+### **Categories**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
 | **id (PK)** | **Identifier code** | **int** |
 | **title** | **Title for course: "Life", "Sport",...** | **varchar(50)** |
 
-**Courses**
+### **Courses**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ Freshemy uses MySql to store and management data.
 | **created\_at** | **Day of creating this course** | **date** |
 | **updated\_at** | **Day of update this course** | **date** |
 
-**courses\_categories**
+### **courses\_categories**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
@@ -88,7 +88,7 @@ Freshemy uses MySql to store and management data.
 | **category\_id (FK)** | **Categori id was assign for course\_id** | **int** |
 | **created\_at** | **day of create course** | **date** |
 
-**Sessions**
+### **Sessions**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
@@ -99,7 +99,7 @@ Freshemy uses MySql to store and management data.
 | **created\_at** | **Day of create this session** | **date** |
 | **updated\_at** | **Day of updating this session** | **date** |
 
-**Lession**
+### **Lession**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
