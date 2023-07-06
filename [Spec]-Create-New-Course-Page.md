@@ -4,7 +4,7 @@
 
 Users who have already been logged in can create a new course and upload the many videos by themselves.
 
-## **CREATE NEW COURSE PAGE**
+## **Create New Course Page**
 
 | **Site position** | Homepage > My course -> Create Course |
 | --- | --- |
