@@ -4,14 +4,14 @@
 
 Users can login to the website with their account.
 
-**Login page**
+## **Login page**
 
 | **Site position** | Homepage \> Login |
 | --- | --- |
 | **Screen** | ![header-not-login-Login](https://github.com/cvn-intern/Freshemy/assets/83505991/0330747b-4e19-4fa4-943b-76177f96a3ba)|
 | **Word Management** | |
 
-**Item descriptions**
+## **Item descriptions**
 
 - Item-1: Email input
 - Item-2: Error area for email input. This item is hidden by default
@@ -21,7 +21,7 @@ Users can login to the website with their account.
 - Item-6: Link to the Sign-up page
 - Item-7: Link to the Forgot password page
 
-**Operations**
+## **Operations**
 
 - You have to enter the email in item-1 and password in item-2
 - After input, click item 6 or enter on the keyboard to login to the website
@@ -32,7 +32,7 @@ Users can login to the website with their account.
 - Click item-6 to move to the sign-up page
 - Click item-7 to move to the forgot password page
 
-**Error**
+## **Error**
 
 | **Error code** | **Error Message** | **Occur Condition** | **Note** |
 | --- | --- | --- | --- |
