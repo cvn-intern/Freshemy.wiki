@@ -4,7 +4,7 @@
 
 Users can see all the courses that the website has.
 
-## **Login page**
+## **List All Courses**
 
 | **Site position** | Homepage \> Courses |
 | --- | --- |
