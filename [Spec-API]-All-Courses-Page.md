@@ -33,49 +33,49 @@ This API will select and then filter, sort, and search based on the params passe
 
         "data":{
 
-        total\_page: number,
+        "total\_page": number,
 
-        total\_record: number,
+        "total\_record": number,
 
-        courses:[
+        "courses":[
 
                     {
 
-                        thumbnail: string,
+                        "thumbnail": string,
 
-                        author:{
+                        "author":{
 
-                                    first\_name: string,
+                                    "first_name": string,
 
-                                    last\_name: string,
+                                    "last\_name": string,
 
-                                    id: number
+                                    "id": number
 
                     },
 
-                        rate: number,
+                        "rate": number,
 
-                        categories:[
+                        "categories":[
 
                                         {
 
-                                                id: number,
+                                                "id": number,
 
-                                                title: string
+                                                "title": string
 
                                         }
 
                                     ],
 
-                        title: string,
+                        "title": string,
 
-                        id: number,
+                        "id": number,
 
-                        summary: string,
+                        "summary": string,
 
-                        status: boolean,
+                        "status": boolean,
 
-                        attendees: number
+                        "attendees": number
 
                 }
 
@@ -92,7 +92,7 @@ This API will select and then filter, sort, and search based on the params passe
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
