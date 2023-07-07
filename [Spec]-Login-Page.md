@@ -17,7 +17,6 @@ Users can login to the website with their account.
 | --- | --- |
 | Email| Email has to be valid ([abc@xyz.com](mailto:abc@xyz.com))| 
 || Email has to be unique |
-|| Lower than 25 characters |
 
 ## **Item descriptions**
 
