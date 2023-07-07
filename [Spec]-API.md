@@ -17,12 +17,12 @@ This API will select the top 10 most registered courses
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
 
-"message": string,
+"message": String,
 
 "status\_code": number
 
@@ -57,7 +57,9 @@ id: number
 ]
 
 }
+```
 
+```json
 - Failure:
 
 {
@@ -69,7 +71,7 @@ id: number
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -93,7 +95,7 @@ This API will select all the categories
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -115,7 +117,9 @@ id: number
 ]
 
 }
+```
 
+```json
 - Failure:
 
 {
@@ -127,7 +131,7 @@ id: number
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -158,7 +162,7 @@ This API will select and then filter, sort, and search based on the params passe
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -218,7 +222,8 @@ attendees: number
 ]
 
 }
-
+```
+```json
 - Failure:
 
 {
@@ -230,7 +235,7 @@ attendees: number
 "status\_code": number
 
 }
-
+```json
 ### **Status code** :
 
 - 200: If the request is successful
@@ -267,7 +272,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -307,7 +312,8 @@ number\_section: number,
 }
 
 }
-
+```
+```json
 - Failure:
 
 {
@@ -319,7 +325,7 @@ number\_section: number,
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -344,7 +350,7 @@ This is the API used to login
 | password | string | true |
 
 ### **Response** :
-
+```json
 - Success:
 
 {
@@ -362,7 +368,8 @@ token: string
 }
 
 }
-
+```
+```json
 - Failure:
 
 {
@@ -374,7 +381,7 @@ token: string
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -403,7 +410,7 @@ This is the API used to register user accounts
 ### **Response** :
 
 - Success:
-
+```
 {
 
 "success" : true,
@@ -413,7 +420,8 @@ This is the API used to register user accounts
 "status\_code": number
 
 }
-
+```
+```json
 - Failure:
 
 {
@@ -425,7 +433,7 @@ This is the API used to register user accounts
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -445,13 +453,13 @@ This api will change the user's avatar
 - PATCH: _/api/users/change-avatar_
 
 **Header :**
-
+```json
 - headers:{
 
 Authorization: "Bearer tokennnnnnnnnn"
 
 }
-
+```
 ### **Request Body** :
 
 | **params** | **type** | **required** |
@@ -461,7 +469,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -471,7 +479,9 @@ Authorization: "Bearer tokennnnnnnnnn"
 "status\_code": number
 
 }
+```
 
+```json
 - Failure:
 
 {
@@ -483,7 +493,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -501,13 +511,13 @@ This api will change the user's information
 - PUT: _/api/users/change-information_
 
 ### **Header :**
-
+```json
 - headers:{
 
 Authorization: "Bearer tokennnnnnnnnn"
 
 }
-
+```
 ### **Request Body** :
 
 | **params** | **type** | **required** |
@@ -519,7 +529,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -529,9 +539,9 @@ Authorization: "Bearer tokennnnnnnnnn"
 "status\_code": number
 
 }
-
+```
 - Failure:
-
+```json
 {
 
 "success": false,
@@ -541,7 +551,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -561,13 +571,13 @@ This API will create a course
 - POST: _/api/courses/_
 
 **Header :**
-
+```json
 - headers:{
 
 Authorization: "Bearer tokennnnnnnnn"
 
 }
-
+```
 ### **Request Body** :
 
 | **params** | **type** | **required** |
@@ -583,7 +593,7 @@ Authorization: "Bearer tokennnnnnnnn"
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -592,6 +602,8 @@ Authorization: "Bearer tokennnnnnnnn"
 
 "status\_code": number
 
+}
+```
 - Failure:
 
 {
@@ -603,7 +615,7 @@ Authorization: "Bearer tokennnnnnnnn"
 "status\_code": number
 
 }
-
+```json
 ### **Status code** :
 
 - 200: If the request is successful
@@ -627,7 +639,7 @@ This API will log out the user account
 **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -637,9 +649,11 @@ This API will log out the user account
 "status\_code": number
 
 }
+```
+
 
 - Failure:
-
+```json
 {
 
 "success": false,
@@ -649,7 +663,7 @@ This API will log out the user account
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -667,13 +681,13 @@ This API will log out the user account
 - GET: _/api/auth/me_
 
 **Header :**
-
+```json
 - headers:{
 
 Authorization: "Bearer tokennnnnnnnnn"
 
 }
-
+```
 ### **Request Body** :
 
 - None
@@ -681,7 +695,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -705,7 +719,9 @@ description: string
 }
 
 }
+```
 
+```json
 - Failure:
 
 {
@@ -717,7 +733,7 @@ description: string
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -738,12 +754,14 @@ This API is used to search your own courses
 
 ### **Header :**
 
-- headers:{
+- headers:
+```json
+{
 
 Authorization: "Bearer tokennnnnnnnnn"
 
 }
-
+```
 ### **Request Body** :
 
 | **params** | **type** | **required** |
@@ -754,7 +772,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -794,7 +812,9 @@ number\_section: number,
 }
 
 }
+```
 
+```json
 - Failure:
 
 {
@@ -806,7 +826,7 @@ number\_section: number,
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -825,12 +845,14 @@ This API will delete your course
 
 ### **Header :**
 
-- headers:{
+- headers:
+```json
+{
 
 Authorization: "Bearer tokennnnnnnnnn"
 
 }
-
+```
 ### **Request body** :
 
 | **params** | **type** | **required** |
@@ -840,7 +862,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 ### **Response** :
 
 - Success:
-
+```json
 {
 
 "success" : true,
@@ -850,9 +872,10 @@ Authorization: "Bearer tokennnnnnnnnn"
 "status\_code": number
 
 }
+```
 
 - Failure:
-
+```json
 {
 
 "success": false,
@@ -862,7 +885,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 "status\_code": number
 
 }
-
+```
 ### **Status code** :
 
 - 200: If the request is successful
