@@ -50,6 +50,8 @@ This API will select the basic information of the author (their course list) or 
 
                                     number\_section: number,
 
+                                    "slug": string
+
                                 }
 
                            ]
