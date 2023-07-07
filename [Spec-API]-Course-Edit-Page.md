@@ -16,7 +16,7 @@ This API will change the course thumbnail
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
