@@ -57,6 +57,7 @@ This api will change the user's avatar
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Edit user information**
@@ -116,6 +117,7 @@ This api will change the user's information
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Logout**
@@ -227,4 +229,5 @@ This API will log out the user account
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
