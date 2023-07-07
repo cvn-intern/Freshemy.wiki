@@ -75,7 +75,7 @@ This API will change the course information
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
