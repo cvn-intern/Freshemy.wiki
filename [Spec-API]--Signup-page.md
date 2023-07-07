@@ -27,7 +27,7 @@ This is the API used to register user accounts
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -40,7 +40,7 @@ This is the API used to register user accounts
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
