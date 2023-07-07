@@ -15,7 +15,7 @@ The database is used to store all Freshemy data. More specifically, the database
 
 **Database Management System (DBMS)**
 
-Freshemy use MySql to store and management data.
+Freshemy uses MySql to store and manage data.
 
 - MySql is a SQL DBMS
 - MySql is a relational database
