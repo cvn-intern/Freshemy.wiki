@@ -14,11 +14,11 @@ This API is used to search your own courses
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -31,59 +31,58 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-"data":{
+        "data":{
 
-total\_page: number,
+        total\_page: number,
 
-total\_record: number,
+        total\_record: number,
 
-courses:[
+        courses:[
 
-{
+                    {
 
-id: number,
+                        id: number,
 
-title: string,
+                        title: string,
 
-summary: string,
+                        summary: string,
 
-rate: number
+                        rate: number
 
-author: string
+                        author: string
 
-category: array
+                        category: array
 
-number\_section: number,
+                        number\_section: number,
 
-}
+                    }
 
-]
+               ]
 
-}
+            }
 
-}
+    }
 ```
 
-```json
 - Failure:
+```json
+    {
 
-{
+        "success": false,
 
-"success": false,
+        "message": string,
 
-"message": string,
+        "status\_code": number
 
-"status\_code": number
-
-}
+    }
 ```
 ### **Status code** :
 
@@ -105,11 +104,11 @@ This API will delete your course
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request body** :
 
@@ -121,28 +120,28 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
