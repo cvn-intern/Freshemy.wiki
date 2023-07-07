@@ -74,14 +74,8 @@ Freshemy use MySql to store and management data.
 | **summary** | **Summary about this course** | **varchar(255)** |
 | **url\_thumbnail** | **Url for thumbnail of video** | **varchar(100)** |
 | **description** | **More detail about this course** | **text** |
-| **is\_delete** | **Var to show soft delete** | **boolean**
-- **soft delete : 1**
-- **default : 0**
- |
-| **status** | **Status of course:** | **boolean**
-- **finish : 1**
-- **updating : 0**
- |
+| **is\_delete** | **Var to show soft delete** | **Boolean (soft delete : 1), (default : 0)** |
+| **status** | **Status of course:** | **Boolean (finish : 1), (updating : 0)** |
 | **created\_at** | **Day of creating this course** | **date** |
 | **updated\_at** | **Day of update this course** | **date** |
 
@@ -101,10 +95,7 @@ Freshemy use MySql to store and management data.
 | **id (PK)** | **Identifier code** | **int** |
 | **course\_id (FK)** | **Course id include this session** | **int** |
 | **title** | **Title of session** | **varchar(100)** |
-| **is\_delete** | **Var to show soft delete** | **boolean**
-- **soft delete : 1**
-- **default : 0**
- |
+| **is\_delete** | **Var to show soft delete** | **Boolean (soft delete : 1), (default : 0)** |
 | **created\_at** | **Day of create this session** | **date** |
 | **updated\_at** | **Day of updating this session** | **date** |
 
@@ -115,10 +106,7 @@ Freshemy use MySql to store and management data.
 | **id (PK)** | **Identifier code** | **int** |
 | **session\_id (FK)** | **Session id include this lession** | **int** |
 | **title** | **title for lesstion** | **varchar(100)** |
-| **is\_deleted** | **Var to show soft delete** | **boolean**
-- **soft delete : 1**
-- **default : 0**
- |
+| **is\_deleted** | **Var to show soft delete** | **Boolean (soft delete : 1), (default : 0)** |
 | **url\_video** | **Url of video in lession** | **varchar(100)** |
 | **created\_at** | **Day of create this lession** | **date** |
 | **updated\_at** | **Day of updating this lession** | **date** |
