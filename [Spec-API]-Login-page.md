@@ -25,11 +25,11 @@ This is the API used to login
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
         "data":{
 
-                    token: string
+                    "token": string
 
                }
 
@@ -43,7 +43,7 @@ This is the API used to login
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
