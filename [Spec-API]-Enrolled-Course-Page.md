@@ -1,6 +1,6 @@
 # **Enrolled Course Page API**
 
-## **Search your own courses**
+## **Search your enrolled courses**
 
 ### **Summary** : 
 
@@ -20,7 +20,7 @@ Search for the course you've signed up for
 
     }
 ```
-### **Request Body** :
+### **Request Query** :
 
 | **params** | **type** | **required** |
 | --- | --- | --- |
@@ -41,9 +41,9 @@ Search for the course you've signed up for
 
         "data":{
 
-                    total\_page: number,
+                    "total\_page": number,
 
-                    total\_record: number,
+                    "total\_record": number,
 
                     courses:[
 
