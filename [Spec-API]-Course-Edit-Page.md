@@ -12,12 +12,14 @@ This API will change the course thumbnail
 
 **Header :**
 
-- headers:{
+- headers:
+```json
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
-
+    }
+```
 ### **Request Body** :
 
 | **params** | **type** | **required** |
@@ -29,25 +31,26 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -69,11 +72,11 @@ This API will change the course information
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -90,27 +93,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"statusc\_ode": number
+        "statusc\_ode": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -132,11 +135,11 @@ This API will change the course information
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Param** :
 
@@ -148,63 +151,63 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"statusc\_ode": number,
+        "statusc\_ode": number,
 
-"data":{
+        "data":{
 
-thumbnail: string,
+                thumbnail: string,
 
-id: number,
+                id: number,
 
-status: boolean,
+                status: boolean,
 
-categories: array\<int\>,
+                categories: array\<int\>,
 
-summary: string,
+                summary: string,
 
-description: string,
+                description: string,
 
-title: string,
+                title: string,
 
-sections:[
+                sections:[
 
-{
+                            {
 
-title: string,
+                                title: string,
 
-updated\_at: string,
+                                updated\_at: string,
 
-lessions: [
+                                lessions: [
 
-title: string,
+                                            title: string,
 
-url\_video: string
+                                            url\_video: string
 
-]
+                                          ]
 
-}
+                            }
 
-]
+                        ]
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -226,11 +229,11 @@ This API will create a new section
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+       Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -243,27 +246,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -285,11 +288,11 @@ This API will select a section based on Id
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+       Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Param** :
 
@@ -301,33 +304,34 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-"data":{
+        "data":{
 
-id: number,
+                    id: number,
 
-title: string
+                    title: string
 
-}
+                }
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -349,11 +353,11 @@ This API will delete a section based on Id
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Param** :
 
@@ -365,27 +369,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -407,11 +411,11 @@ This API will update a section based on Id
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Param** :
 
@@ -429,27 +433,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -471,11 +475,11 @@ This API will create a lesson for section based on sectionId
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -489,27 +493,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ## **Status code** :
 
@@ -531,11 +535,11 @@ This API will select a lesson based on id
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Param** :
 
@@ -547,33 +551,34 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-"data":{
+        "data":{
 
-id: number,
+                    id: number,
 
-url\_video: string
+                    url\_video: string
 
-}
+               }
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -595,11 +600,11 @@ This API will update a lesson based on Id
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Param** :
 
@@ -618,27 +623,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -660,11 +665,11 @@ This API will delete a lesson based on Id
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Param** :
 
@@ -676,27 +681,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -724,35 +729,35 @@ This API will select the basic information of the author (their course list) or 
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-"data":{
+        "data":{
 
-first\_name: string,
+                    first\_name: string,
 
-last\_name: string,
+                    last\_name: string,
 
-}
+               }
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
