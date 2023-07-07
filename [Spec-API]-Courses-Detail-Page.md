@@ -26,57 +26,57 @@ This API will select the details of the course
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
         "data":{
 
-                    id: number,
+                    "id": number,
 
-                    slug: string,
+                    "slug": string,
 
-                    title: string,
+                    "title": string,
 
-                    categories:[
+                    "categories":[
 
                                     {
 
-                                        id: number
+                                        "id": number
 
-                                        title: string
+                                        "title": string
 
                                     }
 
                                ]
 
-                    summary: string,
+                    "summary": string,
 
-                    author:{
+                    "author":{
 
-                                first\_name: string,
+                                "first_name": string,
 
-                                last\_name: string,
+                                "last_name": string,
 
-                                id: number
+                                "id": number
 
                            },
 
-                    ratings: number,
+                    "ratings": number,
 
-                    description: string,
+                    "description": string,
 
-                    sections:[
+                    "sections":[
 
                                 {
 
-                                    title: string,
+                                    "title": string,
 
-                                    updated\_at: string,
+                                    "updated_at": string,
 
-                                    lessions: [
+                                    "lessons": [
 
-                                                title: string,
+                                                "title": string,
 
-                                                url\_video: string
+                                                "url_video": string
 
                                               ]
 
@@ -84,9 +84,9 @@ This API will select the details of the course
 
                             ],
 
-                    created\_at: string,
+                    "created_at": string,
 
-                    updated\_at string
+                    "updated_at": string
 
                 }
 
@@ -142,29 +142,29 @@ This API will select the course ratings
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
         "data":{
 
-                    total\_page: number,
+                    "total_page": number,
 
-                    total\_record: number
+                    "total_record": number
 
-                    list\_ratings:[
+                    "list_ratings":[
 
                                     {
 
-                                        url\_avatar: string,
+                                        "url_avatar": string,
 
-                                        content: string,
+                                        "content": string,
 
-                                        ratings: number,
+                                        "ratings": number,
 
-                                        created\_at: string,
+                                        "created_at": string,
 
-                                        first\_name: string,
+                                        "first_name": string,
 
-                                        last\_name: string
+                                        "last_name": string
 
                                     }
 
@@ -182,7 +182,7 @@ This API will select the course ratings
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -208,7 +208,7 @@ This API will register the course for the user
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -228,7 +228,7 @@ This API will register the course for the user
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -240,7 +240,7 @@ This API will register the course for the user
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -265,11 +265,11 @@ This API will unsubscribe from the course
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -281,27 +281,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status_code": number
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -324,11 +324,11 @@ This API will rate the course and comment
 
 - headers:
 ```json
-{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -342,27 +342,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status_code": number
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
