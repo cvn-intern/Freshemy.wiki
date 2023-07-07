@@ -18,59 +18,58 @@ This API will select the top 10 most registered courses
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": String,
+        "message": String,
 
-"status\_code": number
+        "status\_code": number
 
-"data":[
+        "data":[
 
-{
+                    {
 
-thumbnail: string,
+                        thumbnail: string,
 
-author: string,
+                        author: string,
 
-rate: number,
+                        rate: number,
 
-categories:[
+                        categories:[
 
-{
+                                        {
 
-id: number,
+                                            id: number,
 
-title: string,
+                                            title: string,
 
-}
+                                        }
 
-],
+                                   ],
 
-title: string,
+                        title: string,
 
-id: number
+                        id: number
 
-}
+                    }
 
-]
+              ]
 
-}
+    }
 ```
 
-```json
 - Failure:
+```json
+    {
 
-{
+        "success": false,
 
-"success": false,
+        "message": string,
 
-"message": string,
+        "status\_code": number
 
-"status\_code": number
-
-}
+    }
 ```
 ### **Status code** :
 
@@ -96,41 +95,40 @@ This API will select all the categories
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-"data":[
+        "data":[
 
-{
+                    {
 
-title: string,
+                        title: string,
 
-id: number
+                        id: number
 
-}
+                    }
 
-]
+              ]
 
-}
+    }
 ```
 
-```json
 - Failure:
+```json
+    {
 
-{
+        "success": false,
 
-"success": false,
+        "message": string,
 
-"message": string,
+        "status\_code": number
 
-"status\_code": number
-
-}
+    }
 ```
 ### **Status code** :
 
