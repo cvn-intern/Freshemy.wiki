@@ -27,7 +27,7 @@ Users can see all their enrolled courses.
 - List of the enrolled courses will be splitted into many pages, starting with the number 1,2 and so on.
 - To the previous page, click the item 4. If the current page is number 1, this item will be disabled and cannot be clicked.
 - Go to the next page, click the item 5. If the current page is the last page, this item will be disabled and cannot be clicked
-- Click the item 10 with a specific number to go to the specific page, this will display 2 numbers, the next number and the previous number. Also the number of the last page will be displayed.
+- Click the item 6 with a specific number to go to the specific page, this will display 2 numbers, the next number and the previous number. Also the number of the last page will be displayed.
 
 ## **Error**
 
