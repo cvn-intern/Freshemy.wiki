@@ -15,7 +15,7 @@ This API will create a course
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnn"
 
     }
 ```
@@ -41,7 +41,7 @@ This API will create a course
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -53,7 +53,7 @@ This API will create a course
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
