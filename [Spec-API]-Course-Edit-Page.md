@@ -58,7 +58,7 @@ This API will change the course thumbnail
 - 400: If the request is failed
 - 500: If the server is down
 
-### **Edit course information**
+## **Edit course information**
 
 ### **Summary** : 
 
