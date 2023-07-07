@@ -25,7 +25,7 @@
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -37,7 +37,7 @@
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -75,7 +75,7 @@
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -87,7 +87,7 @@
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
