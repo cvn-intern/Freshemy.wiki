@@ -334,7 +334,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 | --- | --- | --- |
 | course\_id | number | true |
 | ratings | number | true |
-| content | number | true |
+| content | string | true |
 
 ### **Response** :
 
