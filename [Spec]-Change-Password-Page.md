@@ -48,3 +48,4 @@ Users can change their password here
 | CHANGE_PASSWORD_001| Weak password | When the password isn’t strong enough (not satisfied the password term) | New error message |
 | CHANGE_PASSWORD_002| Wrong password | When input of item 1 is wrong | New error message |
 | CHANGE_PASSWORD_003| Must be the same with new password | When input of item 5 is different from item 3 | New error message |
+| CHANGE_PASSWORD_004| Required input | When inputs are blank | New error message |
