@@ -23,7 +23,7 @@ User can recover password here.
 ## **Operations**
 
 - Fill your email in item 1, if term violated then item 2 will be shown, border color of item 1 will turn to red
-- When item 1 is filled, click item 3 to get new password sent to your email
+- When item 1 is filled, click item 3 to get verify link sent to email
 - Click item 4 to go to Login page
 - Click item 5 to back to Signup page
 
@@ -33,3 +33,5 @@ User can recover password here.
 | **Error code** | **Error Message** | **Occur Condition** | **Note** |
 | --- | --- | --- | --- |
 | FORGOT_PASSWORD_001| Invalid email | When the email isn’t valid | |
+| FORGOT_PASSWORD_002| Required input | When the input is blank | |
+| FORGOT_PASSWORD_003| Wrong format | When the email isn’t well-formatted| |
