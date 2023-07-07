@@ -8,7 +8,7 @@ This API will change user's password
 
 ### **Endpoint** :
 
-- GET: _/api/users/change-password_
+- PATCH: _/api/users/change-password_
 
 ### **Request body** :
 
