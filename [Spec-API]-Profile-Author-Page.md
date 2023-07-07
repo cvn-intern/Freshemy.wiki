@@ -29,8 +29,30 @@ This API will select the basic information of the author (their course list) or 
         "data":{
 
                     first\_name: string,
-
                     last\_name: string,
+                    url\_avatar: string,
+                    description: string,
+                      courses:[
+
+                                {
+
+                                    id: number,
+
+                                    title: string,
+
+                                    summary: string,
+
+                                    rate: number
+
+                                    author: string
+
+                                    category: array
+
+                                    number\_section: number,
+
+                                }
+
+                           ]
 
                }
 
