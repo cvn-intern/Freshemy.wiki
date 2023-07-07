@@ -16,15 +16,16 @@ The database is used to store all Freshemy data. More specifically, the database
 - lessons
 
 
-![Untitled](https://github.com/cvn-intern/Freshemy/assets/80274435/13c258d2-e534-45ae-bbe1-86ae8588e4e4)
+![Untitled](https://github.com/cvn-intern/Freshemy/assets/80274435/05a2e266-736f-4231-bcf7-948b25217b16)
+
 
 **Database Management System (DBMS)**
 
-Freshemy use MySql to store and management data.
+Freshemy uses MySql to store and manage data.
 
 - MySql is a SQL DBMS
 - MySql is a relational database
-- MySql stores data entity with tables and records
+- MySql stores data entities with tables and records
 
 **Data items**
 
@@ -45,7 +46,7 @@ Freshemy use MySql to store and management data.
 | **created\_at** | **Day of creating account** | **date** |
 | **update\_at** | **Update's day inf (password)** | **date** |
 | **url\_avatar** | **Url of avatar** | **text** |
-| **description** | **User's description. This field default is blank. User's can write this when create account.** | **text** |
+| **description** | **User's description. This field default is blank. Users can write this when creating an account.** | **text** |
 
 **Rating**
 
@@ -71,7 +72,7 @@ Freshemy use MySql to store and management data.
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
 | **id (PK)** | **Identifier code** | **int** |
-| **title** | **Title for course: "Life", "Sport",...** | **varchar(100)** |
+| **title** | **Title for the course: "Life", "Sport",...** | **varchar(100)** |
 
 **Courses**
 
@@ -84,8 +85,8 @@ Freshemy use MySql to store and management data.
 | **summary** | **Summary about this course** | **varchar(255)** |
 | **url\_thumbnail** | **Url for thumbnail of video** | **varchar(100)** |
 | **description** | **More detail about this course** | **text** |
-| **is\_delete** | **Var to show soft delete** | **Boolean (soft delete : 1), (default : 0)** |
-| **status** | **Status of course:** | **Boolean (finish : 1), (updating : 0)** |
+| **is\_delete** | **Var to show soft delete** | **Boolean (soft delete: 1), (default : 0)** |
+| **status** | **Status of course:** | **Boolean (finish: 1), (updating : 0)** |
 | **created\_at** | **Day of creating this course** | **date** |
 | **updated\_at** | **Day of update this course** | **date** |
 
@@ -98,25 +99,25 @@ Freshemy use MySql to store and management data.
 | **category\_id (FK)** | **Category id was assign for course\_id** | **int** |
 | **created\_at** | **Day of create course** | **date** |
 
-**Sessions**
+**Sections**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
 | **id (PK)** | **Identifier code** | **int** |
-| **course\_id (FK)** | **Course id include this session** | **int** |
-| **title** | **Title of session** | **varchar(100)** |
-| **is\_delete** | **Var to show soft delete** | **Boolean (soft delete : 1), (default : 0)** |
-| **created\_at** | **Day of create this session** | **date** |
-| **updated\_at** | **Day of updating this session** | **date** |
+| **course\_id (FK)** | **Course id include this Sections** | **int** |
+| **title** | **Title of Sections** | **varchar(100)** |
+| **is\_delete** | **Var to show soft delete** | **Boolean (soft delete: 1), (default : 0)** |
+| **created\_at** | **Day of create this Sections** | **date** |
+| **updated\_at** | **Day of updating this Sections** | **date** |
 
 **Lesson**
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
 | **id (PK)** | **Identifier code** | **int** |
-| **session\_id (FK)** | **Session id include this lession** | **int** |
-| **title** | **title for lesstion** | **varchar(100)** |
-| **is\_deleted** | **Var to show soft delete** | **Boolean (soft delete : 1), (default : 0)** |
-| **url\_video** | **Url of video in lession** | **varchar(100)** |
-| **created\_at** | **Day of create this lession** | **date** |
-| **updated\_at** | **Day of updating this lession** | **date** |
+| **session\_id (FK)** | **Sectionsid include this lesson** | **int** |
+| **title** | **title for lesson** | **varchar(100)** |
+| **is\_deleted** | **Var to show soft delete** | **Boolean (soft delete: 1), (default : 0)** |
+| **url\_video** | **Url of video in lesson** | **varchar(100)** |
+| **created\_at** | **Day of create this lesson** | **date** |
+| **updated\_at** | **Day of updating this lesson** | **date** |
