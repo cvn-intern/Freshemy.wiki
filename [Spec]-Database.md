@@ -33,9 +33,7 @@ Freshemy use MySql to store and management data.
 | **email** | **User's email** | **varchar(50)** |
 | **dob** | **User's day of birth** | **date** |
 | **created\_at** | **Day of creating account** | **date** |
-| **update\_at** | **Update's day inf like:**
-- **password**
- | **date** |
+| **update\_at** | **Update's day inf (password)** | **date** |
 | **url\_avatar** | **Url of avatar** | **text** |
 | **description** | **User's description. This field default is blank. User's can write this when create account.** | **text** |
 
