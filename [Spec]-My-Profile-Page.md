@@ -7,9 +7,9 @@
 
 ## **My Profile Page**
 
-| **Site position** | Homepage \> Login |
+| **Site position** | Header -> My profile |
 | --- | --- |
-| **Screen** | ![My profile page](https://github.com/cvn-intern/Freshemy/assets/70811800/4dea7fad-003d-4f87-a11b-6ccb44ba8e71)|
+| **Screen** | ![mprofile](https://github.com/cvn-intern/Freshemy/assets/101402004/1424bb98-9881-493b-a722-281798aaf1a4) |
 | **Word Management** | |
 
 ## **Term**
