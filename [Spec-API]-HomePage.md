@@ -50,7 +50,9 @@ This API will select the top 10 most registered courses
 
                         title: string,
 
-                        id: number
+                        id: number,
+                        
+                        slug: string
 
                     }
 
