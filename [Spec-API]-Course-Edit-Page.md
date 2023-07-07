@@ -56,6 +56,7 @@ This API will change the course thumbnail
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Edit course information**
@@ -119,6 +120,7 @@ This API will change the course information
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Get course information**
@@ -213,6 +215,7 @@ This API will change the course information
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Create section**
@@ -272,6 +275,7 @@ This API will create a new section
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Get section**
@@ -337,6 +341,7 @@ This API will select a section based on Id
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Delete section**
@@ -395,6 +400,7 @@ This API will delete a section based on Id
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Update section**
@@ -459,6 +465,7 @@ This API will update a section based on Id
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Create lesson**
@@ -519,6 +526,7 @@ This API will create a lesson for section based on sectionId
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ### **Get lesson**
@@ -584,6 +592,7 @@ This API will select a lesson based on id
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Update lesson**
@@ -649,6 +658,7 @@ This API will update a lesson based on Id
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
 
 ## **Delete lesson**
@@ -707,4 +717,5 @@ This API will delete a lesson based on Id
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If Unauthorized
 - 500: If the server is down
