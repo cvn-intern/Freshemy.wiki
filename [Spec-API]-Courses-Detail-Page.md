@@ -248,6 +248,7 @@ This API will register the course for the user
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 401: If Unauthorized
 - 500: If the server is down
 
 ## **Unsubscribe course**
@@ -306,6 +307,7 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 401: If Unauthorized
 - 500: If the server is down
 
 ## **Rating course**
@@ -366,4 +368,5 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 401: If Unauthorized
 - 500: If the server is down
