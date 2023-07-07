@@ -46,10 +46,12 @@
 
 - Item 1 will show the logo, click on it to change logo
 - Item 2 will show title
-- Item 3 will show all the categories
-- Item 4 will show description, click on it will dropdown item 8
+- Item 3 will show all the categories, click on it will dropdown item 8
+    + Choose categories of the course here (multi options)
+- Item 4 will show description
 - Item 5 will show summary
 - Item 6 will show status, click on it will dropdown item 7
+    + Choose the status of the course here (1 option)
 - Item 9 to save change to course delta
 - Item 10 will cancel edit detail operation
 - Fill item 11 with new section’s name
