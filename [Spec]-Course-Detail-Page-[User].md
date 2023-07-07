@@ -37,7 +37,9 @@
 - Item 7 will describe the course, it will show some information: course name, author, rating, short description, number of sections
 - Item 4 will describe the course more specific
 -  Each course will have their own sections, each section will be shown by item 1, when user click item 1 it will show section’s detail contains section’s lessons - item 2
--  When click item 2, user will go to lesson’s detail, contain preview video of that lesson and detail of lesson
+-  When click item 2, user will go to lesson’s detail
+    + Lesson's detail contains preview of video if user hasn't subscribed
+    + Lesson's detail contains video if user subscribed.
 -  Item 3 will be the comment section, user can read comments of attendees of the course here, each comment will have the attendee’s name, avatar, comment, rating and comment date
 -  If user hasn’t attended to course, item 8 will be shown, click item 8 to become attendee, when become attendee, item 8 change to item 5, 6
 -  When user click item 5, vote pop up appears
