@@ -258,7 +258,7 @@ This API will unsubscribe from the course
 
 ### **Endpoint** :
 
-- POST: _/api/courses/unsubscribe_
+- DELETE: _/api/courses/unsubscribe_
 
 ### **Header :**
 
