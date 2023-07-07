@@ -11,12 +11,14 @@ This api will change the user's avatar
 - PATCH: _/api/users/change-avatar_
 
 **Header :**
+
+- headers:
 ```json
-- headers:{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -28,29 +30,28 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 
-```json
 - Failure:
+```json
+    {
 
-{
+        "success": false,
 
-"success": false,
+        "message": string,
 
-"message": string,
+        "status\_code": number
 
-"status\_code": number
-
-}
+    }
 ```
 ### **Status code** :
 
@@ -69,12 +70,13 @@ This api will change the user's information
 - PUT: _/api/users/change-information_
 
 ### **Header :**
+- headers:
 ```json
-- headers:{
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -88,27 +90,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
