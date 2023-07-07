@@ -24,7 +24,7 @@ This API will select the basic information of the author (their course list) or 
 
         "message": "string",
 
-        "status\_code": number,
+        "status_code": number,
 
         "data":{
 
