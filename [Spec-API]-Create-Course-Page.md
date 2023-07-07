@@ -10,13 +10,14 @@ This API will create a course
 
 - POST: _/api/courses/_
 
-**Header :**
+### **Header :**
+- headers:
 ```json
-- headers:{
+    {
 
-Authorization: "Bearer tokennnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnn"
 
-}
+    }
 ```
 ### **Request Body** :
 
@@ -34,28 +35,28 @@ Authorization: "Bearer tokennnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 - Failure:
-
-{
-
-"success": false,
-
-"message": string,
-
-"status\_code": number
-
-}
 ```json
+    {
+
+        "success": false,
+
+        "message": string,
+
+        "status\_code": number
+
+    }
+```
 ### **Status code** :
 
 - 200: If the request is successful
@@ -80,29 +81,29 @@ This API will log out the user account
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 
 
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -120,9 +121,10 @@ This API will log out the user account
 
 - GET: _/api/auth/me_
 
-**Header :**
+## **Header :**
+- headers:
 ```json
-- headers:{
+{
 
 Authorization: "Bearer tokennnnnnnnnn"
 
@@ -132,47 +134,46 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - None
 
-**Response** :
+## **Response** :
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number,
+        "status\_code": number,
 
-"data":{
+        "data":{
 
-url\_avatar: string,
+                    url\_avatar: string,
 
-first\_name: string,
+                    first\_name: string,
 
-last\_name: string,
+                    last\_name: string,
 
-email: string,
+                    email: string,
 
-description: string
+                    description: string
 
-}
+               }
 
-}
+    }
 ```
 
-```json
 - Failure:
+```json
+    {
 
-{
+        "success": false,
 
-"success": false,
+        "message": string,
 
-"message": string,
+        "status\_code": number
 
-"status\_code": number
-
-}
+    }
 ```
 ### **Status code** :
 
