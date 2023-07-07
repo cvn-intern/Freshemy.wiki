@@ -1,5 +1,5 @@
 
-![Untitled](https://github.com/cvn-intern/Freshemy/assets/80274435/13c258d2-e534-45ae-bbe1-86ae8588e4e4)
+
 **Database**
 
 **Purpose**
@@ -15,6 +15,9 @@ The database is used to store all Freshemy data. More specifically, the database
 - sections
 - lessons
 
+
+![Untitled](https://github.com/cvn-intern/Freshemy/assets/80274435/13c258d2-e534-45ae-bbe1-86ae8588e4e4)
+
 **Database Management System (DBMS)**
 
 Freshemy use MySql to store and management data.
@@ -26,6 +29,11 @@ Freshemy use MySql to store and management data.
 **Data items**
 
 - **User**
+
+
+
+
+
 
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
