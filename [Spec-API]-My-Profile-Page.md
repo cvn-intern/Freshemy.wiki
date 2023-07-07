@@ -117,3 +117,114 @@ This api will change the user's information
 - 200: If the request is successful
 - 400: If the request is failed
 - 500: If the server is down
+
+## **Logout**
+
+### **Summary** : 
+
+This API will log out the user account
+
+### **Endpoint** :
+
+- POST: /api/auth/logout
+
+### **Request Body** :
+
+- None
+
+### **Response** :
+
+- Success:
+```json
+    {
+
+        "success" : true,
+
+        "message": string,
+
+        "status\_code": number
+
+    }
+```
+- Failure:
+```json
+    {
+
+        "success": false,
+
+        "message": string,
+
+        "status_code": number
+
+    }
+```
+### **Status code** :
+
+- 200: If the request is successful
+- 400: If the request is failed
+- 500: If the server is down
+
+## **Get user information**
+
+### **Summary** : 
+
+This API will log out the user account
+
+### **Endpoint** :
+
+- GET: /api/auth/me
+
+### **Header** 👍
+- headers:
+```json
+    {
+
+        Authorization: "Bearer tokennnnnnnnnn"
+
+    }
+```
+### **Request Body** :
+
+- None
+
+### **Response** :
+
+- Success:
+```json
+    {
+
+        "success" : true,
+
+        "message": string,
+
+        "status_code": number,
+
+        “data”:{
+		 url_avatar: string,
+		 first_name: string,
+		 last_name: string,
+		 email: string,
+		 description: string
+               }
+   }
+
+
+    }
+```
+- Failure:
+```json
+    {
+
+        "success": false,
+
+        "message": string,
+
+        "status_code": number
+
+    }
+```
+### **Status code** :
+
+- 200: If the request is successful
+- 400: If the request is failed
+- 500: If the server is down
