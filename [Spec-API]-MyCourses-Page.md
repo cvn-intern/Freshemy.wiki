@@ -16,7 +16,7 @@ This API is used to search your own courses
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -37,33 +37,33 @@ This API is used to search your own courses
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
         "data":{
 
-        "total\_page": number,
+        "total_page": number,
 
-        "total\_record": number,
+        "total_record": number,
 
-        courses:[
+        "courses":[
 
                     {
 
-                        id: number,
+                        "id": number,
 
-                        title: string,
+                        "title": string,
 
-                        summary: string,
+                        "summary": string,
 
-                        rate: number
+                        "rate": number
 
-                        author: string
+                        "author": string
 
-                        category: array
+                        "category": array
 
-                        number\_section: number,
+                        "number_section": number,
 
-                        slug: string
+                        "slug": string
 
                     }
 
@@ -82,7 +82,7 @@ This API is used to search your own courses
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -129,7 +129,7 @@ This API will delete your course
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -142,7 +142,7 @@ This API will delete your course
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
