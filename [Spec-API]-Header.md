@@ -18,47 +18,47 @@ This API will search every course that suits the keyword
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"statusCode": number
+        "statusCode": number
 
-"data":[
+        "data":[
 
-{
+                {
 
-thumbnail: string,
+                    thumbnail: string,
 
-author: string,
+                    author: string,
 
-rate: number,
+                    rate: number,
 
-category: string,
+                    category: string,
 
-title: string,
+                    title: string,
 
-id: number
+                    id: number
 
-}
+                }
 
-]
+              ]
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"statusCode": number
+        "statusCode": number
 
-}
+    }
 ```
 ### **Status code** :
 
