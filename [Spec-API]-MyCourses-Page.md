@@ -41,9 +41,9 @@ This API is used to search your own courses
 
         "data":{
 
-        total\_page: number,
+        "total\_page": number,
 
-        total\_record: number,
+        "total\_record": number,
 
         courses:[
 
@@ -62,6 +62,8 @@ This API is used to search your own courses
                         category: array
 
                         number\_section: number,
+
+                        slug: string
 
                     }
 
@@ -106,11 +108,11 @@ This API will delete your course
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
-### **Request body** :
+### **Request Params** :
 
 | **params** | **type** | **required** |
 | --- | --- | --- |
@@ -146,6 +148,6 @@ This API will delete your course
 ### **Status code** :
 
 - 200: If the request is successful
-- 400: If the request is failed
+- 401: If the request is failed
 - 404: If the server can't find the courses
 - 500: If the server is down
