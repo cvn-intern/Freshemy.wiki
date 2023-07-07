@@ -11,6 +11,14 @@ Users can login to the website with their account.
 | **Screen** | ![header-not-login-Login](https://github.com/cvn-intern/Freshemy/assets/83505991/0330747b-4e19-4fa4-943b-76177f96a3ba)|
 | **Word Management** | |
 
+## **Term**
+
+| **Field** | **Occur Condition** | 
+| --- | --- |
+| Email| Email has to be valid ([abc@xyz.com](mailto:abc@xyz.com))| 
+|| Email has to be unique |
+|| Lower than 25 characters |
+
 ## **Item descriptions**
 
 - Item-1: Email input
