@@ -1,18 +1,22 @@
-# **Header API**
+# **Change Password API**
 
-## **Search Courses**
+## **Change Password**
 
 ### **Summary** : 
 
-This API will search every course that suits the keyword
+This API will change user's password
 
 ### **Endpoint** :
 
-- GET: _/api/courses/search-result_
+- GET: _/api/users/change-password_
 
 ### **Request body** :
 
-- None
+| **params** | **type** | **required** |
+| --- | --- | --- |
+| current\_password | string | true |
+| new\_password | string | true |
+| comfirm\_passowrd | string | true |
 
 ### **Response** :
 
@@ -25,27 +29,6 @@ This API will search every course that suits the keyword
         "message": string,
 
         "statusCode": number
-
-        "data":[
-
-                {
-
-                    thumbnail: string,
-
-                    author: string,
-
-                    rate: number,
-
-                    category: string,
-
-                    title: string,
-
-                    id: number
-
-                }
-
-              ]
-
     }
 ```
 - Failure:
