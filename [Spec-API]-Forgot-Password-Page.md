@@ -2,7 +2,8 @@
 
 ## **Forgot Password**
 
-### **Summary** : This is the API used to forgot password and the server will response a message in the mail you submit below
+### **Summary** : 
+- This is the API used to forgot password and the server will response a message in the mail you submit below
 
 ### **Endpoint** :
 
