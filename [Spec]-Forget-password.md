@@ -1,10 +1,10 @@
-# **FORGET PASSWORD PAGE**
+# **FORGOT PASSWORD PAGE**
 
 ## **Summary**
 
 User can recover password here.
 
-## **Forget password**
+## **Forgot password**
 
 | **Site position** | Login -> Forget password |
 | --- | --- |
