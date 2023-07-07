@@ -41,8 +41,8 @@
 -  Item 3 will be the comment section, user can read comments of attendees of the course here, each comment will have the attendee’s name, avatar, comment, rating and comment date
 -  If user hasn’t attended to course, item 8 will be shown, click item 8 to become attendee, when become attendee, item 8 change to item 5, 6
 -  When user click item 5, vote pop up appears
-    + User will choose rating in item 9.
-    + Comment in item 10 if needed, limits comment length in frontend
+    + User will choose rating in item 10.
+    + Comment in item 9 if needed, limits comment length in frontend
     + Then click item 11 to save vote.
     + Or click item 12 to end vote operation.
 -  When user click item 6, user become not-attendee, item 5, 6 will turn to 8
