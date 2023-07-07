@@ -37,7 +37,7 @@ This API will change the course thumbnail
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
     }
 ```
 - Failure:
@@ -48,7 +48,7 @@ This API will change the course thumbnail
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -100,7 +100,7 @@ This API will change the course information
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -112,7 +112,7 @@ This API will change the course information
 
         "message": string,
 
-        "statusc\_ode": number
+        "status_code": number
 
     }
 ```
@@ -159,37 +159,37 @@ This API will change the course information
 
         "message": string,
 
-        "statusc\_ode": number,
+        "status_code": number,
 
         "data":{
 
-                thumbnail: string,
+                "thumbnail": string,
 
-                id: number,
+                "id": number,
 
-                status: boolean,
+                "status": boolean,
 
-                categories: array\<int\>,
+                "categories": array\<int\>,
 
-                summary: string,
+                "summary": string,
 
-                description: string,
+                "description": string,
 
-                title: string,
+                "title": string,
 
-                sections:[
+                "sections":[
 
                             {
 
-                                title: string,
+                                "title": string,
 
-                                updated\_at: string,
+                                "updated_at": string,
 
-                                lessions: [
+                                "lessons": [
 
-                                            title: string,
+                                            "title": string,
 
-                                            url\_video: string
+                                            "url_video": string
 
                                           ]
 
@@ -207,7 +207,7 @@ This API will change the course information
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -234,7 +234,7 @@ This API will create a new section
 ```json
     {
 
-       Authorization: "Bearer tokennnnnnnnnn"
+       "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -267,7 +267,7 @@ This API will create a new section
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -294,7 +294,7 @@ This API will select a section based on Id
 ```json
     {
 
-       Authorization: "Bearer tokennnnnnnnnn"
+       "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -314,13 +314,13 @@ This API will select a section based on Id
 
         "message": string,
 
-        "status\_code": number,
+        "status_code": number,
 
         "data":{
 
-                    id: number,
+                    "id": number,
 
-                    title: string
+                    "title": string
 
                 }
     }
@@ -333,7 +333,7 @@ This API will select a section based on Id
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -360,7 +360,7 @@ This API will delete a section based on Id
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -380,7 +380,7 @@ This API will delete a section based on Id
 
         "message": string,
 
-        "status\_code": number,
+        "status_code": number,
 
     }
 ```
@@ -392,7 +392,7 @@ This API will delete a section based on Id
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -419,7 +419,7 @@ This API will update a section based on Id
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -445,7 +445,7 @@ This API will update a section based on Id
 
         "message": string,
 
-        "status\_code": number,
+        "status_code": number,
 
     }
 ```
@@ -457,7 +457,7 @@ This API will update a section based on Id
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -484,7 +484,7 @@ This API will create a lesson for section based on sectionId
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -506,7 +506,7 @@ This API will create a lesson for section based on sectionId
 
         "message": string,
 
-        "status\_code": number,
+        "status_code": number,
 
     }
 ```
@@ -518,7 +518,7 @@ This API will create a lesson for section based on sectionId
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -545,7 +545,7 @@ This API will select a lesson based on id
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -565,7 +565,7 @@ This API will select a lesson based on id
 
         "message": string,
 
-        "status\_code": number,
+        "status_code": number,
 
         "data":{
 
@@ -584,7 +584,7 @@ This API will select a lesson based on id
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -611,7 +611,7 @@ This API will update a lesson based on Id
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -638,7 +638,7 @@ This API will update a lesson based on Id
 
         "message": string,
 
-        "status\_code": number,
+        "status_code": number,
 
     }
 ```
@@ -650,7 +650,7 @@ This API will update a lesson based on Id
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -677,7 +677,7 @@ This API will delete a lesson based on Id
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -697,7 +697,7 @@ This API will delete a lesson based on Id
 
         "message": string,
 
-        "status\_code": number,
+        "status_code": number,
 
     }
 ```
@@ -709,7 +709,7 @@ This API will delete a lesson based on Id
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
