@@ -16,7 +16,7 @@ This api will change the user's avatar
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -36,7 +36,7 @@ This api will change the user's avatar
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -49,7 +49,7 @@ This api will change the user's avatar
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -75,7 +75,7 @@ This api will change the user's information
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -97,7 +97,7 @@ This api will change the user's information
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -109,7 +109,7 @@ This api will change the user's information
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -144,7 +144,7 @@ This API will log out the user account
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -181,7 +181,7 @@ This API will log out the user account
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -202,11 +202,11 @@ This API will log out the user account
         "status_code": number,
 
         “data”:{
-		 url_avatar: string,
-		 first_name: string,
-		 last_name: string,
-		 email: string,
-		 description: string
+		 "url_avatar": string,
+		 "first_name": string,
+		 "last_name": string,
+		 "email": string,
+		 "description": string
                }
    }
 
