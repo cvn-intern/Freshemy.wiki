@@ -54,6 +54,6 @@ Users can create new accounts here
 | SIGN_UP_001 | This email has already been used | When user login, the email or password is incorrect | New error message |
 | SIGN_UP_002 | First name is required | When first name field isn’t filled | New error message |
 | SIGN_UP_003 | Last name is required | When last name field isn’t filled | New error message |
-| SIGN_UP_004 | Invalid email | When the email isn’t valid | New error message |
+| SIGN_UP_004 | Invalid email | When the email is wrong formatted | New error message |
 | SIGN_UP_005 | Weak password | When the password isn’t strong enough (not satisfied the password term) | New error message |
 | SIGN_UP_006 | Too many characters | When terms about character limit is violated | New error message |
