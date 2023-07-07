@@ -20,89 +20,89 @@ This API will select the details of the course
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-"data":{
+        "data":{
 
-id: number,
+                    id: number,
 
-slug: string,
+                    slug: string,
 
-title: string,
+                    title: string,
 
-categories:[
+                    categories:[
 
-{
+                                    {
 
-id: number
+                                        id: number
 
-title: string
+                                        title: string
 
-}
+                                    }
 
-]
+                               ]
 
-summary: string,
+                    summary: string,
 
-author:{
+                    author:{
 
-first\_name: string,
+                                first\_name: string,
 
-last\_name: string,
+                                last\_name: string,
 
-id: number
+                                id: number
 
-},
+                           },
 
-ratings: number,
+                    ratings: number,
 
-description: string,
+                    description: string,
 
-sections:[
+                    sections:[
 
-{
+                                {
 
-title: string,
+                                    title: string,
 
-updated\_at: string,
+                                    updated\_at: string,
 
-lessions: [
+                                    lessions: [
 
-title: string,
+                                                title: string,
 
-url\_video: string
+                                                url\_video: string
 
-]
+                                              ]
 
-}
+                                }
 
-],
+                            ],
 
-created\_at: string,
+                    created\_at: string,
 
-updated\_at string
+                    updated\_at string
 
-}
+                }
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"statusCode": number
+        "statusCode": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -136,55 +136,55 @@ This API will select the course ratings
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-"data":{
+        "data":{
 
-total\_page: number,
+                    total\_page: number,
 
-total\_record: number
+                    total\_record: number
 
-list\_ratings:[
+                    list\_ratings:[
 
-{
+                                    {
 
-url\_avatar: string,
+                                        url\_avatar: string,
 
-content: string,
+                                        content: string,
 
-ratings: number,
+                                        ratings: number,
 
-created\_at: string,
+                                        created\_at: string,
 
-first\_name: string,
+                                        first\_name: string,
 
-last\_name: string
+                                        last\_name: string
 
-}
+                                    }
 
-],
+                                  ],
 
-}
+                }
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -204,12 +204,14 @@ This API will register the course for the user
 
 ### **Header :**
 
-- headers:{
+- headers:
+```json
+    {
 
-Authorization: "Bearer tokennnnnnnnnn"
+        Authorization: "Bearer tokennnnnnnnnn"
 
-}
-
+    }
+```
 ### **Request Body** :
 
 | **params** | **type** | **required** |
@@ -220,27 +222,27 @@ Authorization: "Bearer tokennnnnnnnnn"
 
 - Success:
 ```json
-{
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
