@@ -24,35 +24,35 @@ This API will select the top 10 most registered courses
 
         "message": String,
 
-        "status\_code": number
+        "status_code": number
 
         "data":[
 
                     {
 
-                        thumbnail: string,
+                        "thumbnail": string,
 
-                        author: string,
+                        "author": string,
 
-                        rate: number,
+                        "rate": number,
 
-                        categories:[
+                        "categories":[
 
                                         {
 
-                                            id: number,
+                                            "id": number,
 
-                                            title: string,
+                                            "title": string,
 
                                         }
 
                                    ],
 
-                        title: string,
+                        "title": string,
 
-                        id: number,
+                        "id": number,
                         
-                        slug: string
+                        "slug": string
 
                     }
 
@@ -69,7 +69,7 @@ This API will select the top 10 most registered courses
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
@@ -103,15 +103,15 @@ This API will select all the categories
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
         "data":[
 
                     {
 
-                        title: string,
+                        "title": string,
 
-                        id: number
+                        "id": number
 
                     }
 
@@ -128,7 +128,7 @@ This API will select all the categories
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
