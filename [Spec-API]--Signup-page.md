@@ -20,29 +20,29 @@ This is the API used to register user accounts
 ### **Response** :
 
 - Success:
-```
-{
+```json
+    {
 
-"success" : true,
+        "success" : true,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 
 - Failure:
 ```json
-{
+    {
 
-"success": false,
+        "success": false,
 
-"message": string,
+        "message": string,
 
-"status\_code": number
+        "status\_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
