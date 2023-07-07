@@ -16,37 +16,36 @@ This is the API used to login
 | password | string | true |
 
 ### **Response** :
-```json
+
 - Success:
-
-{
-
-"success" : true,
-
-"message": string,
-
-"status\_code": number
-
-"data":{
-
-token: string
-
-}
-
-}
-```
 ```json
+    {
+
+        "success" : true,
+
+        "message": string,
+
+        "status\_code": number
+
+        "data":{
+
+                    token: string
+
+               }
+
+    }
+```
 - Failure:
+```json
+    {
 
-{
+        "success": false,
 
-"success": false,
+        "message": string,
 
-"message": string,
+        "status\_code": number
 
-"status\_code": number
-
-}
+    }
 ```
 ### **Status code** :
 
