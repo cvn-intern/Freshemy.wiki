@@ -16,7 +16,7 @@ This API will change user's password
 | --- | --- | --- |
 | current\_password | string | true |
 | new\_password | string | true |
-| comfirm\_passowrd | string | true |
+| comfirm\_password | string | true |
 
 ### **Response** :
 
@@ -28,7 +28,7 @@ This API will change user's password
 
         "message": string,
 
-        "statusCode": number
+        "status_code": number
     }
 ```
 - Failure:
@@ -39,7 +39,7 @@ This API will change user's password
 
         "message": string,
 
-        "statusCode": number
+        "status_code": number
 
     }
 ```
