@@ -16,7 +16,7 @@ Search for the course you've signed up for
 ```json
     {
 
-        Authorization: "Bearer tokennnnnnnnnn"
+        "Authorization": "Bearer tokennnnnnnnnn"
 
     }
 ```
@@ -37,31 +37,31 @@ Search for the course you've signed up for
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
         "data":{
 
-                    "total\_page": number,
+                    "total_page": number,
 
-                    "total\_record": number,
+                    "total_record": number,
 
                     courses:[
 
                                 {
 
-                                    id: number,
+                                    "id": number,
 
-                                    title: string,
+                                    "title": string,
 
-                                    summary: string,
+                                    "summary": string,
 
-                                    rate: number
+                                    "rate": number
 
-                                    author: string
+                                    "author": string
 
-                                    category: array
+                                    "category": array
 
-                                    number\_section: number,
+                                    "number_section": number,
 
                                 }
 
@@ -80,7 +80,7 @@ Search for the course you've signed up for
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
     }
 ```
