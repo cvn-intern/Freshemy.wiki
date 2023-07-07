@@ -22,7 +22,7 @@ This API will select the basic information of the author (their course list) or 
 
         "success" : true,
 
-        "message": string,
+        "message": "string",
 
         "status\_code": number,
 
