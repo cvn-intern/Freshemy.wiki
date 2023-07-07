@@ -39,7 +39,8 @@ Users who have already been logged in can create a new course and upload the man
 ## **Error**
 
 | **Error code** | **Error Message** | **Occur Condition** | **Note** |
+| -- | -- | -- | -- |
 | CREATE_COURSE_001 | Title is required | When a user creates a new course without entering a title. | New error message |
 | CREATE_COURSE_002 | Description is required | When a user creates a new course without entering a description. | New error message |
 | CREATE_COURSE_003 | Summary is required | When a user creates a new course without entering a summary. | New error message |
-| CREATE_COURSE_004 | Catefgory is required | When a user creates a new course without choosing category. | New error message |
+| CREATE_COURSE_004 | Category is required | When a user creates a new course without choosing category. | New error message |
