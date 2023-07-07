@@ -47,4 +47,5 @@ This API will change user's password
 
 - 200: If the request is successful.
 - 400: If the request is failed.
+- 404: If Unauthorized
 - 500: If the server is down.
