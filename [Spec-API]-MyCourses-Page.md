@@ -20,7 +20,7 @@ This API is used to search your own courses
 
     }
 ```
-### **Request Body** :
+### **Request Query** :
 
 | **params** | **type** | **required** |
 | --- | --- | --- |
