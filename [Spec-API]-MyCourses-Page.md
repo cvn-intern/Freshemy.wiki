@@ -151,4 +151,5 @@ This API will delete your course
 - 200: If the request is successful
 - 400: If the request is failed
 - 401: If Unauthorized
+- 404: If the server cannot find the requested resource
 - 500: If the server is down
