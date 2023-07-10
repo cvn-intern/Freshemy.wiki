@@ -13,7 +13,7 @@
 | **Site position** | Homepage -> Course detail |
 | --- | --- |
 || All course - search -> Course detail |
-| **Screen** |![coursedetail-guest](https://github.com/cvn-intern/Freshemy/assets/101402004/fe5c7bce-25e2-40a3-beed-db7a522f5935)|
+| **Screen** |![header-not-login-Course detail (GUEST)](https://github.com/cvn-intern/Freshemy/assets/83505991/cf143afc-6e48-4330-a0e9-9737a18da59f)|
 
 ## **Term**
 
