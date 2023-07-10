@@ -76,5 +76,5 @@ This API will select the basic information of the author (their course list) or 
 
 - 200: If the request is successful
 - 400: If the request is failed
-- 404: If the server can't find the email
+- 404: If the server cannot find the requested resource
 - 500: If the server is down
