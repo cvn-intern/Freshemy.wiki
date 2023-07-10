@@ -9,7 +9,6 @@ User can recover password here.
 | **Site position** | Login -> Forget password |
 | --- | --- |
 | **Screen** |![forgotpassword](https://github.com/cvn-intern/Freshemy/assets/101402004/cf4d7113-f111-4112-ad69-ec536cc5d598) |
-| **Word Management** ||
 
 ## **Item descriptions**
 
