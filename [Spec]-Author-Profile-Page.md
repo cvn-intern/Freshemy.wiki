@@ -7,7 +7,7 @@ User can see author profile with (avatar, name, about, and list of author’s vi
 
 | **Site position** | Homepage -> List All Course Page -> Course Detail -> Author Profile Page |
 | --- | --- |
-| **Screen** | ![My profile page](https://github.com/cvn-intern/Freshemy/assets/70811800/43e19ed6-ac1b-458a-bc80-cb95c571bad0)|
+| **Screen** | ![header-not-login-Profile author page](https://github.com/cvn-intern/Freshemy/assets/83505991/751bc558-203a-4deb-a640-314f46a8799b)|
 
 ## **Item descriptions**
 
