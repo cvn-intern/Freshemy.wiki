@@ -8,7 +8,7 @@ Users or guests can overview information about the courses (popular videos, cate
 
 | **Site position** | Homepage |
 | --- | --- |
-| **Screen** |![forgotpassword](https://github.com/cvn-intern/Freshemy/assets/70811800/bb9130a4-3663-4935-9322-9312bff46c42)) |
+| **Screen** | ![homepage](https://github.com/cvn-intern/Freshemy/assets/101402004/3e007930-5e8b-4b72-95cc-f2b05663d114)|
 
 ## **Item descriptions**
 
