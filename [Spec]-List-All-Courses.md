@@ -9,7 +9,6 @@ Users can see all the courses that the website has.
 | **Site position** | Homepage \> Courses |
 | --- | --- |
 | **Screen** | ![listallcourse](https://github.com/cvn-intern/Freshemy/assets/101402004/d1e931e1-15fa-4161-8f01-586c2f015231)|
-| **Word Management** ||
 
 
 ## **Item descriptions**
