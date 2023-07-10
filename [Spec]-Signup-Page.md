@@ -9,7 +9,6 @@ Users can create new accounts here
 | **Site position** | Login/Homepage -> Signup |
 | --- | --- |
 | **Screen** | ![Signup Page](https://github.com/cvn-intern/Freshemy/assets/70811800/753d1ec9-0189-482a-91a5-489964f93bfa)|
-| **Word Management** | |
 
 ## **Term**
 
