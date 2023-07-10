@@ -108,6 +108,7 @@ This API will select the details of the course
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If the server cannot find the requested resource
 - 500: If the server is down
 
 ## **Get list ratings of course**
@@ -190,6 +191,7 @@ This API will select the course ratings
 
 - 200: If the request is successful
 - 400: If the request is failed
+- 404: If the server cannot find the requested resource
 - 500: If the server is down
 
 ## **Register course**
@@ -246,7 +248,7 @@ This API will register the course for the user
 ```
 ### **Status code** :
 
-- 200: If the request is successful
+- 201: If successfully created
 - 400: If the request is failed
 - 401: If Unauthorized
 - 500: If the server is down
@@ -366,7 +368,7 @@ This API will rate the course and comment
 ```
 ### **Status code** :
 
-- 200: If the request is successful
+- 201: If successfully created
 - 400: If the request is failed
 - 401: If Unauthorized
 - 500: If the server is down
