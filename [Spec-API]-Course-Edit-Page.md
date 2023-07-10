@@ -15,9 +15,7 @@ This API will change the course thumbnail
 - headers:
 ```json
     {
-
         "Authorization": "Bearer tokennnnnnnnnn"
-
     }
 ```
 ### **Request Body** :
@@ -216,6 +214,7 @@ This API will change the course information
 - 200: If the request is successful
 - 400: If the request is failed
 - 401: If Unauthorized
+- 404: If the server cannot find the requested resource
 - 500: If the server is down
 
 ## **Create section**
@@ -342,6 +341,7 @@ This API will select a section based on Id
 - 200: If the request is successful
 - 400: If the request is failed
 - 401: If Unauthorized
+- 404: If the server cannot find the requested resource
 - 500: If the server is down
 
 ## **Delete section**
@@ -593,6 +593,7 @@ This API will select a lesson based on id
 - 200: If the request is successful
 - 400: If the request is failed
 - 401: If Unauthorized
+- 404: If the server cannot find the requested resource
 - 500: If the server is down
 
 ## **Update lesson**
