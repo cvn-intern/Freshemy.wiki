@@ -14,10 +14,10 @@ This API will select and then filter, sort, and search based on the params passe
 
 | **params** | **type** | **required** |
 | --- | --- | --- |
-| page\_index | number | true |
+| page_index | number | true |
 | keyword | string | false |
 | categories | array\<int\> | false |
-| sort\_by | string | false |
+| sort_by | string | false |
 
 ### **Response** :
 
@@ -29,13 +29,13 @@ This API will select and then filter, sort, and search based on the params passe
 
         "message": string,
 
-        "status\_code": number
+        "status_code": number
 
         "data":{
 
-        "total\_page": number,
+        "total_page": number,
 
-        "total\_record": number,
+        "total_record": number,
 
         "courses":[
 
@@ -47,7 +47,7 @@ This API will select and then filter, sort, and search based on the params passe
 
                                     "first_name": string,
 
-                                    "last\_name": string,
+                                    "last_name": string,
 
                                     "id": number
 
