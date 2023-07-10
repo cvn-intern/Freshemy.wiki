@@ -13,7 +13,6 @@
 || All course - search -> Course detail |
 || Enrolled course -> Course detail |
 | **Screen** |![coursedetail-user](https://github.com/cvn-intern/Freshemy/assets/101402004/50a5ff4f-5e40-45b4-9242-b9bcfd8b5927) |
-| **Word Management** ||
 
 ## **Item descriptions**
 
