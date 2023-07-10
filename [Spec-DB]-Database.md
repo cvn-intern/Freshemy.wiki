@@ -115,7 +115,7 @@ Freshemy uses MySql to store and manage data.
 | **Associated Data** | **Description** | **Format** |
 | --- | --- | --- |
 | **id (PK)** | **Identifier code** | **int** |
-| **session\_id (FK)** | **Sectionsid include this lesson** | **int** |
+| **section\_id (FK)** | **Sectionsid include this lesson** | **int** |
 | **title** | **title for lesson** | **varchar(100)** |
 | **is\_deleted** | **Var to show soft delete** | **Boolean (soft delete: 1), (default : 0)** |
 | **url\_video** | **Url of video in lesson** | **varchar(100)** |
