@@ -8,7 +8,7 @@ The header of the website.
 
 | **Site position** | All Page |
 | --- | --- |
-| **Screen** | ![header-not-login-Header-not-login (1)](https://github.com/cvn-intern/Freshemy/assets/83505991/46a420ee-e8a5-45ca-9257-087d4c3767c5) ![header-not-login-Header-login](https://github.com/cvn-intern/Freshemy/assets/83505991/1aa18fba-2c0e-4b79-8f71-aa5926fbf600) |
+| **Screen** |![header](https://github.com/cvn-intern/Freshemy/assets/101402004/2e4493b0-8d3d-4d65-ae1f-83539fdd6aea)  |
 
 ## **Item descriptions**
 
