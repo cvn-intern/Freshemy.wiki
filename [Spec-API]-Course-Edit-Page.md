@@ -273,7 +273,7 @@ This API will create a new section
 ```
 ### **Status code** :
 
-- 200: If the request is successful
+- 201: If successfully created
 - 400: If the request is failed
 - 401: If Unauthorized
 - 500: If the server is down
@@ -524,7 +524,7 @@ This API will create a lesson for section based on sectionId
 ```
 ## **Status code** :
 
-- 200: If the request is successful
+- 201: If successfully created
 - 400: If the request is failed
 - 401: If Unauthorized
 - 500: If the server is down
