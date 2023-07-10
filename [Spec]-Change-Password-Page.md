@@ -8,7 +8,7 @@ Users can change their password here
 
 | **Site position** | Header -> Change password |
 | --- | --- |
-| **Screen** | ![Change Password Page](https://github.com/cvn-intern/Freshemy/assets/70811800/691d9611-014f-4cd6-9c38-c7a3109c0e99)|
+| **Screen** | ![header-not-login-Change password](https://github.com/cvn-intern/Freshemy/assets/83505991/0237a302-799e-4b02-ad5c-1a2e93ceb4c4)|
 
 ## **Term**
 
