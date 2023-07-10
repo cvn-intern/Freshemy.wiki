@@ -9,7 +9,6 @@
 | **Site position** | Course detail (author) -> Edit course |
 | --- | --- |
 | **Screen** | ![editcourse](https://github.com/cvn-intern/Freshemy/assets/101402004/20cf03e2-47b4-4d9b-a113-e98ece25ce07)|
-| **Word Management** ||
 
 ## **Item descriptions**
 
