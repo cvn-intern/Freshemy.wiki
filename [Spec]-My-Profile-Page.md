@@ -10,7 +10,6 @@
 | **Site position** | Header -> My profile |
 | --- | --- |
 | **Screen** | ![mprofile](https://github.com/cvn-intern/Freshemy/assets/101402004/1424bb98-9881-493b-a722-281798aaf1a4) |
-| **Word Management** | |
 
 ## **Term**
 
