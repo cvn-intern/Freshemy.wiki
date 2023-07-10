@@ -14,7 +14,6 @@
 || Enrolled course -> Course detail |
 || My course -> Course detail |
 | **Screen** | ![Course Detail Page [Author]](https://github.com/cvn-intern/Freshemy/assets/70811800/c70533a8-0f03-4ca8-b9c9-ee448937dedd)|
-| **Word Management** | |
 
 ## **Item descriptions**
 
