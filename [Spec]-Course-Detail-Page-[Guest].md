@@ -14,7 +14,6 @@
 | --- | --- |
 || All course - search -> Course detail |
 | **Screen** |![coursedetail-guest](https://github.com/cvn-intern/Freshemy/assets/101402004/fe5c7bce-25e2-40a3-beed-db7a522f5935)|
-| **Word Management** ||
 
 ## **Term**
 
