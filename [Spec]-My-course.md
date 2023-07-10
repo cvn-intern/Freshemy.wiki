@@ -9,8 +9,6 @@
 | **Site position** | Header -> My course |
 | --- | --- |
 | **Screen** |![mycourse](https://github.com/cvn-intern/Freshemy/assets/101402004/49864977-af53-4033-a0e2-eb62acf80727)|
-| **Word Management** ||
-
 ## **Item descriptions**
 
 - Item 1: Search my course.
