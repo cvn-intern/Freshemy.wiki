@@ -46,6 +46,6 @@ This is the API used to register user accounts
 ```
 ### **Status code** :
 
-- 200: If the request is successful
+- 201: If successfully created
 - 400: If the request is failed
 - 500: If the server is down
