@@ -9,7 +9,6 @@ Users can see all their enrolled courses.
 | **Site position** | Homepage \> Enrolled Courses |
 | --- | --- |
 | **Screen** | ![header-not-login-Enrolled course](https://github.com/cvn-intern/Freshemy/assets/83505991/9f629625-6565-48b5-a41e-d71cfb6d1908)|
-| **Word Management** ||
 
 ## **Item descriptions**
 
