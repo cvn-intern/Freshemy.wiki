@@ -10,6 +10,17 @@ This API will change user's password
 
 - PATCH: _/api/users/change-password_
 
+**Header :**
+
+- headers:
+```json
+    {
+
+        "Authorization": "Bearer tokennnnnnnnnn"
+
+    }
+```
+
 ### **Request body** :
 
 | **params** | **type** | **required** |
