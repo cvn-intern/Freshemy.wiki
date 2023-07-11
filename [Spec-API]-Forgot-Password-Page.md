@@ -3,7 +3,7 @@
 ## **Forgot Password**
 
 ### **Summary** : 
-- This is the API used to forgot password and the server will response a message in the mail you submit below
+- Request reset password using Gmail when forgot
 
 ### **Endpoint** :
 
@@ -19,38 +19,31 @@
 
 - Success:
 ```json
-    {
-
-        "success" : true,
-
-        "message": string,
-
-        "status_code": number
-
-    }
+{
+    "success": true,
+    "message": string,
+    "status_code": number
+}
 ```
 - Failure:
 ```json
-    {
-
-        "success": false,
-
-        "message": string,
-
-        "status_code": number
-
-    }
+{
+    "success": false,
+    "message": string,
+    "status_code": number
+}
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 404: If the server can't find the email
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Request successfully | Login successfully, return data |
+| 400| Validation fail | Request body field missing|
+| 404| Invalid email | The email doesn't exist in the database |
+| 500| Server down | Server is down |
 
 ## **Reset Password**
 
-### **Summary** : This API is used to reset password when forgot password
+### **Summary**: Reset password 
 
 ### **Endpoint** :
 
@@ -69,31 +62,24 @@
 
 - Success:
 ```json
-    {
-
-        "success" : true,
-
-        "message": string,
-
-        "status_code": number
-
-    }
+{
+    "success": true,
+    "message": string,
+    "status_code": number
+}
 ```
 - Failure:
 ```json
-    {
-
-        "success": false,
-
-        "message": string,
-
-        "status_code": number
-
-    }
+{
+    "success": false,
+    "message": string,
+    "status_code": number
+}
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 404: If the server can't find the email
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Request successfully | Login successfully, return data |
+| 400| Validation fail | Request body field missing|
+| 404| Invalid email | The email doesn't exist in the database |
+| 500| Server down | Server is down |
