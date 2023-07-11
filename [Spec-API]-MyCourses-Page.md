@@ -22,10 +22,10 @@ This API is used to search your own courses
 ```
 ### **Request Query** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| page\_index | number | true |
-| keyword | string | false |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| page\_index | number | true | page index to get data |
+| keyword | string | false | keyword to search data |
 
 ### **Response** :
 
@@ -115,9 +115,9 @@ This API will delete your course
 ```
 ### **Request Params** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| id | number | true | course identifier |
 
 ### **Response** :
 
