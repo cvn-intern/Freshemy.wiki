@@ -23,71 +23,71 @@ This API will select and then filter, sort, and search based on the params passe
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-        "data":{
+    "data":{
 
-                    "total_page": number,
+                "total_page": number,
 
-                    "total_record": number,
+                "total_record": number,
 
-                    "courses":[
+                "courses":[
 
-                                {
+                            {
 
-                                    "thumbnail": string,
+                                "thumbnail": string,
 
-                                    "author":{
+                                "author":{
 
-                                                "first_name": string,
+                                "first_name": string,
 
-                                                "last_name": string,
+                                "last_name": string,
 
-                                                "id": number
+                                "id": number
 
-                                            },
+                            },
 
-                                     "rate": number,
+                                "rate": number,
 
-                                     "categories":[
+                                "categories":[
 
-                                                    {
+                                                {
 
-                                                        "id": number,
+                                                    "id": number,
 
-                                                        "title": string
+                                                    "title": string
 
-                                                    }
+                                                }
 
-                                                ],
+                                             ],
 
-                                     "title": string,
+                                "title": string,
 
-                                     "id": number,
+                                "id": number,
 
-                                     "summary": string,
+                                "summary": string,
 
-                                     "status": boolean,
+                                "status": boolean,
 
-                                     "attendees": number
+                                "attendees": number
 
-                                }
+                            }
 
-                              ]
+                          ]
 
-                }
-    }
+           }
+}
 ```
 
 - Failure:
 ```json
-    {
+{
 
         "success": false,
 
@@ -95,7 +95,7 @@ This API will select and then filter, sort, and search based on the params passe
 
         "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 
