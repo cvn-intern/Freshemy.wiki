@@ -21,15 +21,15 @@ This API will create a course
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| title | string | true |
-| slug | string | true |
-| status | boolean | true |
-| description | string | true |
-| summary | string | true |
-| categories | array\<int\> | true |
-| thumbnail | file | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| title | string | true | title of course |
+| slug | string | true | slug of course |
+| status | boolean | true | status of course |
+| description | string | true | description of course |
+| summary | string | true | summary of course |
+| categories | array\<int\> | true | list category of course |
+| thumbnail | file | true | thumbnail file of course |
 
 ### **Response** :
 
