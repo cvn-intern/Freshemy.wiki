@@ -27,7 +27,7 @@ This API will change user's password
 | --- | --- | --- | --- |
 | current\_password | string | true | Current account password |
 | new\_password | string | true | New password want to change |
-| comfirm\_password | string | Confirm the new password you want to change |
+| comfirm\_password | string | true | Confirm the new password you want to change |
 
 ### **Response** :
 
