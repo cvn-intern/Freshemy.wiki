@@ -11,9 +11,9 @@
 
 ### **Request body** :
 
-| params | type | required |
-| --- | --- | --- |
-| email | string | true |
+| Params | Type | Required | Description |
+| --- | --- | --- | --- |
+| email | string | true | User's email to retrieve password |
 
 ### **Response** :
 
@@ -51,12 +51,11 @@
 
 ### **Request body** :
 
-| params | type | required |
-| --- | --- | --- |
-| new\_password | string | true |
-| comfirm\_password | string | true |
-| key\_verify | string | true |
-| email | string | true |
+| Params | Type | Required | Description |
+| --- | --- | --- | --- |
+| new\_password | string | true | New password for account is being retrieved |
+| comfirm\_password | string | true | Confirm password again | 
+| key\_verify | string | true | Verification key to recover password |
 
 ### **Response** :
 
@@ -81,5 +80,4 @@
 | --- | --- | --- |
 | 200| Request successfully | Login successfully, return data |
 | 400| Validation fail | Request body field missing|
-| 404| Invalid email | The email doesn't exist in the database |
 | 500| Server down | Server is down |
