@@ -8,7 +8,7 @@
 
 | **Site position** | Course detail (author) -> Edit course |
 | --- | --- |
-| **Screen** | ![header-not-login-Edit course](https://github.com/cvn-intern/Freshemy/assets/83505991/3944b40f-9431-4911-ac97-8912dd4cedcf)|
+| **Screen** |![header-not-login-Edit course (1)](https://github.com/cvn-intern/Freshemy/assets/83505991/aa53dad5-866c-40b7-bc0d-a701ad2fa52b)|
 
 ## **Item descriptions**
 
