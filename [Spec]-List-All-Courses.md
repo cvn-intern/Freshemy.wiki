@@ -8,14 +8,14 @@ Users can see all the courses that the website has.
 
 | **Site position** | Homepage \> Courses |
 | --- | --- |
-| **Screen** | ![header-not-login-List All Course (3)](https://github.com/cvn-intern/Freshemy/assets/83505991/8e91b848-f612-4b6d-a1c3-c9d37c137ade)|
+| **Screen** |![listallcourse](https://github.com/cvn-intern/Freshemy/assets/101402004/3e266af8-7c67-471e-8316-f5482dbccbce) |
 
 
 ## **Item descriptions**
 
 - Item-1: Filter button
 - Item-2: Sorting button dropdown
-- Item-3: List of filter in dropdown list
+- Item-3: List of filter in the dropdown list
 - Item-4: Choice filter by rating star
 - Item-5: Choice filter by category
 - Item-6: The course
@@ -25,13 +25,13 @@ Users can see all the courses that the website has.
 - Item-10: Number of the page
 
 ## **Operations**
-- Click item-2 to dropdown a list of standard sort.
+- Click item-2 to drop down a list of standard sorts.
 - Click item-3 to sort by the standard you choose.
-- Click item-4 to filt by the specific star you choose.
-- Click item-5 to filt by the specific category you choose.
+- Click item-4 to filter by the specific star you choose.
+- Click item-5 to filter by the specific category you choose.
 - Click item-6 to link to the detail course page.
-- Click item-7 to move to author profile page.
-- List of the enrolled courses will be splitted into many pages, starting with the number 1,2 and so on.
+- Click item-7 to move to the author profile page.
+- The list of the enrolled courses will be split into many pages, starting with the number 1, 2 and so on.
 - To the previous page, click the item 4. If the current page is number 1, this item will be disabled and cannot be clicked.
 - Go to the next page, click the item 5. If the current page is the last page, this item will be disabled and cannot be clicked.
-- Click the item 10 with a specific number to go to the specific page, this will display 2 numbers, the next number and the previous number. Also the number of the last page will be displayed.
+- Click item 10 with a specific number to go to the specific page, this will display 2 numbers, the next number and the previous number. Also, the number of the last page will be displayed.
