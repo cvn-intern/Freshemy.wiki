@@ -87,11 +87,12 @@ This API is used to search your own courses
     }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get the list of courses data successfully, return data|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to get data |
+| 500| Server down | Server is down |
 
 ## **Delete My Courses**
 
@@ -147,9 +148,10 @@ This API will delete your course
     }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 404: If the server cannot find the requested resource
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Delete successfully | Delete course successfully|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to delete course |
+| 404| Can't find resource| Course data doesn't exist in the database |
+| 500| Server down | Server is down |
