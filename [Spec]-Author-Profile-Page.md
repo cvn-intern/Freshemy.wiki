@@ -1,7 +1,7 @@
 # AUTHOR PROFILE PAGE
 
 ## **Summary**
-User can see author profile with (avatar, name, about, and list of author’s video) 
+Users can see the author's profile with (avatar, name, about, and list of author’s courses) 
 
 ## **My Profile Page**
 
@@ -14,11 +14,11 @@ User can see author profile with (avatar, name, about, and list of author’s vi
 - Item 1: Author’s avatar
 - Item 2: Author’s name
 - Item 3: Author’s description
-- Item 4: Course in list of author’s courses
+- Item 4: Course in the list of author’s courses
 
 ## **Operations**
 
-Users can click on item-4 to see course's detail
+Users can click on item-4 to see the course's detail
 
 
 ## **Error**
