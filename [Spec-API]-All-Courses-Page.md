@@ -98,7 +98,8 @@ This API will select and then filter, sort, and search based on the params passe
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get lesson data successfully, return data|
+| 400| Validation failed | Request body field missing|
+| 500| Server down | Server is down |
