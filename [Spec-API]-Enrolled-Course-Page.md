@@ -14,11 +14,11 @@ Search for the course you've signed up for
 
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 ### **Request Query** :
 
@@ -31,58 +31,58 @@ Search for the course you've signed up for
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-        "data":{
+    "data":{
 
-                    "total_page": number,
+                "total_page": number,
 
-                    "total_record": number,
+                "total_record": number,
 
-                    "courses":[
+                "courses":[
 
-                                {
+                            {
 
-                                    "id": number,
+                                "id": number,
 
-                                    "title": string,
+                                "title": string,
 
-                                    "summary": string,
+                                "summary": string,
 
-                                    "rate": number
+                                "rate": number
 
-                                    "author": string
+                                "author": string
 
-                                    "category": array
+                                "category": array
 
-                                    "number_section": number,
+                                "number_section": number,
 
-                                }
+                            }
 
-                             ]
+                          ]
 
-                }
+            }
 
-    }
+}
 ```
 
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 
