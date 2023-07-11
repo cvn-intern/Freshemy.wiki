@@ -20,10 +20,10 @@ This API will change the course thumbnail
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| course\_id | number | true |
-| thumbnail | file | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| course\_id | number | true | course identifier |
+| thumbnail | file | true | course thumbnail file |
 
 ### **Response** :
 
