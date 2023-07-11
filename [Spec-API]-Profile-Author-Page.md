@@ -10,9 +10,9 @@ This API will select the basic information of the author (their course list) or 
 
 ### **Request Param** :
 
-| params | type | required |
-| --- | --- | --- |
-| id | number | true |
+| Params | Type | Required | Description |
+| --- | --- | --- | --- |
+| id | number | true | User identifier |
 
 **Response** :
 
