@@ -8,7 +8,7 @@ This API will select and then filter, sort, and search based on the params passe
 
 ### **Endpoint** :
 
-- GET: _/api/courses/?page_index={page_index}&category={category}&keyword={keyword}&sort_by={sort_by}
+- GET: _/api/courses/?page_index={page_index}&category={category}&keyword={keyword}&sort_by={sort_by}_
 
 ### **Request Query** :
 
