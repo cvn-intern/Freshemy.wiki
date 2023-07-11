@@ -2,7 +2,7 @@
 
 ### **Summary** : 
 
-This is the API used to login
+Login with email and password
 
 ### **Endpoint** :
 
@@ -19,36 +19,26 @@ This is the API used to login
 
 - Success:
 ```json
-    {
-
-        "success" : true,
-
-        "message": string,
-
-        "status_code": number
-
-        "data":{
-
-                    "token": string
-
-               }
-
-    }
+{
+    "success": true,
+    "message": string,
+    "status_code": number
+    "data": {
+        "token": string
+        }
+}
 ```
 - Failure:
 ```json
-    {
-
-        "success": false,
-
-        "message": string,
-
-        "status_code": number
-
-    }
+{
+    "success": false,
+    "message": string,
+    "status_code": number
+}
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Logged in successfully | Login successfully, return data |
+| 400| Invalid user | Invalid email or password|
+| 500| Server down | Server is down |
