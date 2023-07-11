@@ -5,16 +5,17 @@
 - [5. Login Page](#5-login-page)
 - [6. Change Password Page](#6-change-password-page)
 - [7. Forget Password Page](#7-forget-password-page)
-- [8. My Profile Page](#8-my-profile-page)
-- [9. Author Profile Page](#9-author-profile-page)
-- [10. List All Courses Page](#10-list-all-courses-page)
-- [11. Enrolled Courses Page](#11-enrolled-courses-page)
-- [12. My Course Page](#12-my-course-page)
-- [13. Course Detail Page [Guest]](#13-course-detail-page-guest)
-- [14. Course Detail Page [User]](#14-course-detail-page-user)
-- [15. Course Detail Page [Author]](#15-course-detail-page-author)
-- [16. Create New Course Page](#16-create-new-course-page)
-- [17. Edit Course Detail Page](#17-edit-course-detail-page)
+- [8. Reset Password Page](#8-reset-password-page)
+- [9. My Profile Page](#9-my-profile-page)
+- [10. Author Profile Page](#10-author-profile-page)
+- [11. List All Courses Page](#11-list-all-courses-page)
+- [12. Enrolled Courses Page](#12-enrolled-courses-page)
+- [13. My Course Page](#13-my-course-page)
+- [14. Course Detail Page [Guest]](#14-course-detail-page-guest)
+- [15. Course Detail Page [User]](#15-course-detail-page-user)
+- [16. Course Detail Page [Author]](#16-course-detail-page-author)
+- [17. Create New Course Page](#17-create-new-course-page)
+- [18. Edit Course Detail Page](#18-edit-course-detail-page)
 
 
 # 1. HEADER
@@ -317,7 +318,51 @@ User can recover password here.
 
 ***
 
-# 8. My Profile Page
+# 8. Reset Password Page
+## **Summary**
+
+Users can reset passwords here.
+
+## **Forgot password**
+
+| **Site position** | Verify link -> Reset password |
+| --- | --- |
+| **Screen** |![resetpassword](https://github.com/cvn-intern/Freshemy/assets/101402004/2d034001-5abc-43ba-b0cd-a0b49532aabe)|
+
+## **Term**
+
+| **Field** | **Description** | 
+| --- | --- |
+| Password | Password has to be strong (8-15 characters, including number, upper, lower, special) |
+
+## **Item descriptions**
+
+- Item 1: New password input
+- Item 2: Error new password - This field is hidden by default
+- Item 3: Confirm new password input 
+- Item 4: Error confirm new password - This field is hidden by default
+- Item 5: Confirm button
+
+
+## **Operations**
+
+- Fill in your new password in item 1
+    + If the new password is blank or violates the password term then item 2 will show, and the borderline  color of item 1 will turn to red
+- Fill in your confirm new password in item 3
+    + If its different from the input in item 1 then item 4 will show, and the borderline color of item 3 will turn to red
+- When filling in all items, click item 5 to confirm the password change
+
+## **Error**
+
+| **Error code** | **Error Message** | **Occur Condition** | **Note** |
+| --- | --- | --- | --- |
+| RESET_PASSWORD_001| Required input | When the input is blank | |
+| RESET_PASSWORD_002| Weak password | When the new password violates the password term | |
+| RESET_PASSWORD_003| It must be the same with new password | When the confirm new password is different from new password | |
+
+***
+
+# 9. My Profile Page
 ## **Summary**
 
 - User can check and update their own profile here
@@ -373,7 +418,7 @@ User can recover password here.
 
 ***
 
-# 9. Author Profile Page
+# 10. Author Profile Page
 ## **Summary**
 Users can see the author's profile with (avatar, name, about, and list of author’s courses) 
 
@@ -427,7 +472,7 @@ Users can click on item-4 to see the course's detail
 
 ***
 
-# 10. List All Courses Page
+# 11. List All Courses Page
 ## **Summary**
 
 Users can see all the courses that the website has.
@@ -466,7 +511,7 @@ Users can see all the courses that the website has.
 
 ***
 
-# 11. Enrolled Courses Page
+# 12. Enrolled Courses Page
 ## **Summary**
 
 Users can see all their enrolled courses.
@@ -503,7 +548,7 @@ Users can see all their enrolled courses.
 
 ***
 
-# 12. My Course Page
+# 13. My Course Page
 ## **Summary**
 
 - Users who have already been logged in can view all their courses which they created and uploaded videos on each course.
@@ -550,7 +595,7 @@ Users can see all their enrolled courses.
 
 ***
 
-# 13. Course Detail Page [Guest]
+# 14. Course Detail Page [Guest]
 ## **Summary**
 
 - Guest view course detail here
@@ -594,7 +639,7 @@ Users can see all their enrolled courses.
 
 ***
 
-# 14. Course Detail Page [User]
+# 15. Course Detail Page [User]
 ## **Summary**
 
 - User view course detail here
@@ -650,7 +695,7 @@ Users can see all their enrolled courses.
 
 ***
 
-# 15. Course Detail Page [Author]
+# 16. Course Detail Page [Author]
 ## **Summary**
 
 - Users can view course detail here
@@ -697,7 +742,7 @@ Users can see all their enrolled courses.
 
 ***
 
-# 16. Create New Course Page
+# 17. Create New Course Page
 ## **Summary**
 
 Users who have already been logged in can create a new course and upload the many videos by themselves.
@@ -744,7 +789,7 @@ Users who have already been logged in can create a new course and upload the man
 
 ***
 
-# 17. Edit Course Detail Page
+# 18. Edit Course Detail Page
 ## **Summary**
 
 - Users can edit their course’s detail here
