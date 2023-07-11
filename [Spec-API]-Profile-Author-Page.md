@@ -18,47 +18,47 @@ This API will select the basic information of the author (their course list) or 
 
 - Success:
 ```json
-    {
+{
 
-        "success": true,
+    "success": true,
 
-        "message": "string",
+    "message": "string",
 
-        "status_code": number,
+    "status_code": number,
 
-        "data":{
+    "data":{
 
-                    "first_name": string,
-                    "last_name": string,
-                    "url_avatar": string,
-                    "description": string,
-                    "courses":[
+                "first_name": string,
+                "last_name": string,
+                "url_avatar": string,
+                "description": string,
+                "courses":[
 
-                                {
+                            {
 
-                                    "id": number,
+                                "id": number,
 
-                                    "title": string,
+                                "title": string,
 
-                                    "summary": string,
+                                "summary": string,
 
-                                    "rate": number
+                                "rate": number
 
-                                    "author": string
+                                "author": string
 
-                                    "category": array
+                                "category": array
 
-                                    "number_section": number,
+                                "number_section": number,
 
-                                    "slug": string
+                                "slug": string
 
-                                }
+                            }
 
-                           ]
+                         ]
 
-               }
+           }
 
-    }
+}
 ```
 - Failure:
 ```json
