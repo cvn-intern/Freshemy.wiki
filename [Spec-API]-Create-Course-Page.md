@@ -13,11 +13,11 @@ This API will create a course
 ### **Header :**
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnn"
 
-    }
+}
 ```
 ### **Request Body** :
 
@@ -35,27 +35,27 @@ This API will create a course
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 
