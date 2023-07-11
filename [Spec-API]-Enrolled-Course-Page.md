@@ -22,10 +22,10 @@ Search for the course you've signed up for
 ```
 ### **Request Query** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| page\_index | number | true |
-| keyword | string | false |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| page\_index | number | true | page index to get data |
+| keyword | string | false | keyword to search data |
 
 ### **Response** :
 
