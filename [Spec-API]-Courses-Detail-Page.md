@@ -22,7 +22,7 @@ This API will select the details of the course
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -105,11 +105,12 @@ This API will select the details of the course
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 404: If the server cannot find the requested resource
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get course detail data successfully, return data|
+| 400| Validation failed | Request body field missing|
+| 404| Can't find requested resource| Course detail data doesn't exist in the database |
+| 500| Server down | Server is down |
 
 ## **Get list ratings of course**
 
@@ -139,7 +140,7 @@ This API will select the course ratings
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -188,11 +189,12 @@ This API will select the course ratings
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 404: If the server cannot find the requested resource
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get course rating data successfully, return data|
+| 400| Validation failed | Request body field missing|
+| 404| Can't find requested resource| Course rating data doesn't exist in the database |
+| 500| Server down | Server is down |
 
 ## **Register course**
 
@@ -226,7 +228,7 @@ This API will register the course for the user
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -247,11 +249,12 @@ This API will register the course for the user
 }
 ```
 ### **Status code** :
-
-- 201: If successfully created
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Subscribe successfully | Subscribe course successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to subscribe course |
+| 500| Server down | Server is down |
 
 ## **Unsubscribe course**
 
@@ -285,7 +288,7 @@ This API will unsubscribe from the course
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -306,11 +309,12 @@ This API will unsubscribe from the course
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Unsubscribe successfully | Unsubscribe course successfully|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to unsubscribe course|
+| 500| Server down | Server is down |
 
 ## **Rating course**
 
@@ -346,7 +350,7 @@ This API will rate the course and comment
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -367,8 +371,9 @@ This API will rate the course and comment
 }
 ```
 ### **Status code** :
-
-- 201: If successfully created
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Rate successfully | Rate course successfully|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to rate course |
+| 500| Server down | Server is down |
