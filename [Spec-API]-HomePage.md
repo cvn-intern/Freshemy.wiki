@@ -18,60 +18,60 @@ This API will select the top 10 most registered courses
 
 - Success:
 ```json
-{
+    {
 
-    "success" : true,
+        "success" : true,
 
-    "message": String,
+        "message": String,
 
-    "status_code": number
+        "status_code": number
 
-    "data":[
+        "data":[
 
-                {
+                    {
 
-                    "thumbnail": string,
+                        "thumbnail": string,
 
-                    "author": string,
+                        "author": string,
 
-                    "rate": number,
+                        "rate": number,
 
-                    "categories":[
+                        "categories":[
 
-                                    {
+                                        {
 
-                                         "id": number,
+                                            "id": number,
 
-                                         "title": string,
+                                            "title": string,
 
-                                    }
+                                        }
 
-                                 ],
+                                   ],
 
-                    "title": string,
+                        "title": string,
 
-                    "id": number,
+                        "id": number,
                         
-                    "slug": string
+                        "slug": string
 
-                }
+                    }
 
-           ]
+              ]
 
-}
+    }
 ```
 
 - Failure:
 ```json
-{
+    {
 
-    "success": false,
+        "success": false,
 
-    "message": string,
+        "message": string,
 
-    "status_code": number
+        "status_code": number
 
-}
+    }
 ```
 ### **Status code** :
 
@@ -97,43 +97,44 @@ This API will select all the categories
 
 - Success:
 ```json
-{
+    {
 
-    "success" : true,
+        "success" : true,
 
-    "message": string,
+        "message": string,
 
-    "status_code": number
+        "status_code": number
 
-    "data":[
+        "data":[
 
-                {
+                    {
 
-                    "title": string,
+                        "title": string,
 
-                    "id": number
+                        "id": number
 
-                }
+                    }
 
-           ]
+              ]
 
-}
+    }
 ```
 
 - Failure:
 ```json
-{
+    {
 
-    "success": false,
+        "success": false,
 
-    "message": string,
+        "message": string,
 
-    "status_code": number
+        "status_code": number
 
-}
+    }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get top 10 courses data successfully, return data|
+| 400| Validation failed | Request body field missing|
+| 500| Server down | Server is down |
