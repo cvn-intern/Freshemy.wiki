@@ -8,16 +8,16 @@ This API will select and then filter, sort, and search based on the params passe
 
 ### **Endpoint** :
 
-- POST: _/api/courses/paging_
+- GET: _/api/courses/?page_index={page_index}&category={category}&keyword={keyword}&sort_by={sort_by}
 
-### **Request Body** :
+### **Request Query** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| page_index | number | true |
-| keyword | string | false |
-| categories | array\<int\> | false |
-| sort_by | string | false |
+| **params** | **type** | **required** | **description** |
+| --- | --- | --- | --- |
+| page_index | number | true | page index to get data |
+| keyword | string | false | keywords to search |
+| category | int | false | category id to filter |
+| sort_by | string | false | keywords to sort (newest, attendee) |
 
 ### **Response** :
 
