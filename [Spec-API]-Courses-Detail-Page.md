@@ -12,9 +12,9 @@ This API will select the details of the course
 
 ### **Request Query** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| slug | string | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| slug | string | true | slug of the course |
 
 ### **Response** :
 
@@ -123,15 +123,15 @@ This API will select the course ratings
 
 ### **Request Query** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| page\_index | number | true |
+| **params** | **type** | **required** | **Description** |
+| --- | --- | --- | --- |
+| page\_index | number | true | page index to get data |
 
 ### **Request Params** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| slug | string | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| slug | string | true | slug of the course | 
 
 ### **Response** :
 
@@ -216,9 +216,9 @@ This API will register the course for the user
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| course\_id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| course\_id | number | true | course identifier |
 
 ### **Response** :
 
@@ -275,9 +275,9 @@ This API will unsubscribe from the course
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| course\_id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| course\_id | number | true | course identifier |
 
 **Response** :
 
@@ -334,11 +334,11 @@ This API will rate the course and comment
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| course\_id | number | true |
-| ratings | number | true |
-| content | string | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| course\_id | number | true | course identifier |
+| ratings | number | true | score of rating |
+| content | string | true | content of rating |
 
 ### **Response** :
 
