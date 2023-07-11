@@ -79,14 +79,14 @@ This API will change the course information
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| course\_id | number | true |
-| title | string | true |
-| slug | string | true |
-| summary | string | true |
-| description | string | true |
-| categories | array\<int\> | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| course\_id | number | true | course identifier |
+| title | string | true | title of course |
+| slug | string | true | slug of course |
+| summary | string | true | summary of course |
+| description | string | true | description of course |
+| categories | array\<int\> | true | list category of course |
 
 ### **Response** :
 
@@ -143,9 +143,9 @@ This API will change the course information
 ```
 ### **Request Param** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| id | number | true | course identifier |
 
 ### **Response** :
 
@@ -240,10 +240,10 @@ This API will create a new section
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| title | string | true |
-| course\_id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| title | string | true | title of section |
+| course\_id | number | true | course identifier |
 
 ### **Response** :
 
@@ -300,9 +300,9 @@ This API will select a section based on Id
 ```
 ### **Request Param** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| id | number | true | section identifier  |
 
 ### **Response** :
 
@@ -367,9 +367,9 @@ This API will delete a section based on Id
 ```
 ### **Request Param** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| id | number | true | section identifier |
 
 ### **Response** :
 
@@ -426,15 +426,15 @@ This API will update a section based on Id
 ```
 ### **Request Param** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| id | number | true | section identifier |
 
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| title | string | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| title | string | true | title of section |
 
 ### **Response** :
 
@@ -491,11 +491,11 @@ This API will create a lesson for section based on sectionId
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| video | file | true |
-| title | string | true |
-| section\_id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| video | file | true | video files of the lesson |
+| title | string | true | title of lesson |
+| section\_id | number | true | section identifier |
 
 ### **Response** :
 
@@ -552,9 +552,9 @@ This API will select a lesson based on id
 ```
 ### **Request Param** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| id | number | true | lesson identifier |
 
 ### **Response** :
 
@@ -619,16 +619,16 @@ This API will update a lesson based on Id
 ```
 ### **Request Param** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| id | number | true | lesson identifier |
 
 **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| title | string | true |
-| video | file | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| title | string | true | title of lesson |
+| video | file | true | video files of the course |
 
 **Response** :
 
@@ -685,9 +685,9 @@ This API will delete a lesson based on Id
 ```
 ### **Request Param** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| id | number | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| id | number | true | lesson identifier |
 
 ### **Response** :
 
