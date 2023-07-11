@@ -22,7 +22,7 @@ User can recover password here.
 ## **Operations**
 
 - Fill your email in item 1, if term violated then item 2 will be shown, border color of item 1 will turn to red
-- When item 1 is filled, click item 3 to get verify link sent to email
+- When item 1 is filled, click item 3 to get verify link sent to email. Click the verify link to direct to the reset password page.
 - Click item 4 to go to Login page
 - Click item 5 to back to Signup page
 
