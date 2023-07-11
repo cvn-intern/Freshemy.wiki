@@ -2,18 +2,18 @@
 
 ## **Summary**
 
-- User can check and update their own profile here
-- User can also logout here
+- Users can check and update their own profile here
+- Users can also logout here
 
 ## **My Profile Page**
 
 | **Site position** | Header -> My profile |
 | --- | --- |
-| **Screen** | ![mprofile](https://github.com/cvn-intern/Freshemy/assets/101402004/1424bb98-9881-493b-a722-281798aaf1a4) |
+| **Screen** | ![myprofile](https://github.com/cvn-intern/Freshemy/assets/101402004/b72ad9bf-af9c-4d77-9efb-328fed7954a9) |
 
 ## **Term**
 
-| **Field** | **Occur Condition** | 
+| **Field** | **Description** | 
 | --- | --- |
 | First name | Lower than 15 characters |
 | Last name | Lower than 15 characters |
@@ -34,14 +34,14 @@
 ## **Operations**
 
 - Click item 1 to change avatar
-- Fill first name in item 2, normal border color is black
+- Fill first name in item 2, the normal border color is black
   - If item 2 isn’t filled then item 3 will be shown, border color of item 2 will turn to red
-- Fill last name in item 4, normal border color is black
+- Fill last name in item 4, the normal border color is black
   - If item 4 isn’t filled then item 5 will be shown, border color of item 4 will turn to red
-- Fill description about yourself in item 8 (optional), normal border color is black
-- When any of item 2, 4, 8 violated the limit number of characters, item 3, 5, 9 will be shown
-  - Border color of item 2, 4, 8 will turn to red
-- When all item are filled, click item 6 to edit profile
+- Fill description about yourself in item 8 (optional), the normal border color is black
+- When any of item 2, 4, or 8 violated the limit number of characters, item 3, 5, and 9 will be shown
+  - The border color of item 2, 4, and 8 will turn red
+- When all items are filled, click item 6 to edit the profile
 - Click item 7 to logout
 
 
