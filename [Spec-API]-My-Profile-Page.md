@@ -14,11 +14,11 @@ This api will change the user's avatar
 
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 ### **Request Body** :
 
@@ -30,28 +30,28 @@ This api will change the user's avatar
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 | Status code | Message | Description|
@@ -74,11 +74,11 @@ This api will change the user's information
 ### **Header :**
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 ### **Request Body** :
 
@@ -92,27 +92,27 @@ This api will change the user's information
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 | Status code | Message | Description|
@@ -141,27 +141,27 @@ This API will log out the user account
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 | Status code | Message | Description|
@@ -183,11 +183,11 @@ This API will get user information
 ### **Header** 👍
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 ### **Request Body** :
 
@@ -197,37 +197,34 @@ This API will get user information
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number,
+    "status_code": number,
 
-        “data”:{
-		 "url_avatar": string,
-		 "first_name": string,
-		 "last_name": string,
-		 "email": string,
-		 "description": string
-               }
-   }
-
-
-    }
+    “data”:{
+                "url_avatar": string,
+                "first_name": string,
+		"last_name": string,
+		"email": string,
+		"description": string
+           }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 | Status code | Message | Description|
