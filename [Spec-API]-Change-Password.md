@@ -55,8 +55,9 @@ This API will change user's password
     }
 ```
 ### **Status code** :
-
-- 200: If the request is successful.
-- 400: If the request is failed.
-- 401: If Unauthorized
-- 500: If the server is down.
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Change password successfully | Change password successfully |
+| 400| Validation failed | Request body field missing |
+| 401| Unauthorized | Invalid token |
+| 500| Server down | Server is down |
