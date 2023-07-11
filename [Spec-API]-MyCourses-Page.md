@@ -14,11 +14,11 @@ This API is used to search your own courses
 
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 ### **Request Query** :
 
@@ -31,60 +31,58 @@ This API is used to search your own courses
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-        "data":{
+    "data":{
 
-        "total_page": number,
+    "total_page": number,
 
-        "total_record": number,
+    "total_record": number,
 
-        "courses":[
+    "courses":[
 
-                    {
+                {
 
-                        "id": number,
+                    "id": number,
 
-                        "title": string,
+                    "title": string,
 
-                        "summary": string,
+                    "summary": string,
 
-                        "rate": number
+                    "rate": number
 
-                        "author": string
+                    "author": string
 
-                        "category": array
+                    "category": array
 
-                        "number_section": number,
+                    "number_section": number,
 
-                        "slug": string
+                    "slug": string
 
-                    }
+                }
 
-               ]
+              ]
 
-            }
-
-    }
+}
 ```
 
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 | Status code | Message | Description|
@@ -124,28 +122,28 @@ This API will delete your course
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 | Status code | Message | Description|
