@@ -85,8 +85,9 @@ Search for the course you've signed up for
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get subscribed courses data successfully, return data|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to get subscribed courses data|
+| 500| Server down | Server is down |
