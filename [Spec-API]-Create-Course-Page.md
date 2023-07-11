@@ -58,8 +58,9 @@ This API will create a course
 }
 ```
 ### **Status code** :
-
-- 201: If successfully created
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Create successfully | Create course successfully|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to create course |
+| 500| Server down | Server is down |
