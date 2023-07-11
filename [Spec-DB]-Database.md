@@ -59,6 +59,7 @@ Freshemy uses MySql to store and manage data.
 | **score** | **User's course ratings** | **Int** |
 | **content** | **Comment about this course** | **text** |
 | **created\_at** | **Day of create this rating** | **date** |
+| **updated\_at** | **Day of update this rating** | **date** |
 
 **enrolled**
 
@@ -68,6 +69,7 @@ Freshemy uses MySql to store and manage data.
 | **user\_id (FK)** | **User id enrolled this course** | **int** |
 | **course\_id (FK)** | **Course id was enrolled** | **int** |
 | **created\_at** | **Day when user was enrolled** | **date** |
+| **updated\_at** | **Day when user was update enrolled** | **date** |
 
 **categories**
 
@@ -75,6 +77,8 @@ Freshemy uses MySql to store and manage data.
 | --- | --- | --- |
 | **id (PK)** | **Identifier code** | **int** |
 | **title** | **Title for the course: "Life", "Sport",...** | **varchar(100)** |
+| **created\_at** | **Day of create this category** | **date** |
+| **updated\_at** | **Day of update this category** | **date** |
 
 **courses**
 
@@ -100,6 +104,7 @@ Freshemy uses MySql to store and manage data.
 | **course\_id (FK)** | **Course id have category\_id** | **int** |
 | **category\_id (FK)** | **Category id was assign for course\_id** | **int** |
 | **created\_at** | **Day of create course** | **date** |
+| **updated\_at** | **Day of update course** | **date** |
 
 **sections**
 
