@@ -14,11 +14,11 @@ This API will change user's password
 
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 
 ### **Request body** :
