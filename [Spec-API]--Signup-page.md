@@ -2,7 +2,7 @@
 
 ### **Summary** : 
 
-This is the API used to register user accounts
+Register new account 
 
 ### **Endpoint** :
 
@@ -21,31 +21,24 @@ This is the API used to register user accounts
 
 - Success:
 ```json
-    {
-
-        "success" : true,
-
-        "message": string,
-
-        "status_code": number
-
-    }
+{
+    "success": true,
+    "message": string,
+    "status_code": number
+}
 ```
 
 - Failure:
 ```json
-    {
-
-        "success": false,
-
-        "message": string,
-
-        "status_code": number
-
-    }
+{
+    "success": false,
+    "message": string,
+    "status_code": number
+}
 ```
 ### **Status code** :
-
-- 201: If successfully created
-- 400: If the request is failed
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Sign up successfully | Sign up successfully |
+| 400| Validation failed | Request body field missing|
+| 500| Server down | Server is down |
