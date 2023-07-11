@@ -54,11 +54,12 @@ This api will change the user's avatar
     }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Change avatar successfully | Change avatar successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to change avatar |
+| 500| Server down | Server is down |
 
 ## **Edit user information**
 
@@ -114,11 +115,13 @@ This api will change the user's information
     }
 ```
 ### **Status code** :
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Update profile successfully | Update profile successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to update profile |
+| 500| Server down | Server is down |
 
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
 
 ## **Logout**
 
@@ -161,16 +164,17 @@ This API will log out the user account
     }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Log out successfully | Log out successfully |
+| 400| Can't logout | Can't logout |
+| 500| Server down | Server is down |
 
 ## **Get user information**
 
 ### **Summary** : 
 
-This API will log out the user account
+This API will get user information
 
 ### **Endpoint** :
 
@@ -226,8 +230,9 @@ This API will log out the user account
     }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get profile successfully | Get profile successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to get profile |
+| 500| Server down | Server is down |
