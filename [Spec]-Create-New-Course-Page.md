@@ -8,7 +8,7 @@ Users who have already been logged in can create a new course and upload the man
 
 | **Site position** | Homepage > My course -> Create Course |
 | --- | --- |
-| **Screen** |![Create New Course](https://github.com/cvn-intern/Freshemy/assets/70811800/653cf24c-3d1f-4eb8-9b69-dfb1061c978f) |
+| **Screen** | ![header-not-login-Create Course](https://github.com/cvn-intern/Freshemy/assets/83505991/9a336567-5431-4cd9-b175-7b31348c8328) |
 
 ## **Item descriptions**
 
