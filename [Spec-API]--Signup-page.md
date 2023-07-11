@@ -10,12 +10,12 @@ Register new account
 
 **Request body** :
 
-| params | type | required |
-| --- | --- | --- |
-| first\_name | string | true |
-| last\_name | string | true |
-| email | string | true |
-| password | string | true |
+| Params | Type | Required | Description |
+| --- | --- | --- | --- |
+| first\_name | string | true | User's first name |
+| last\_name | string | true | User's last name |
+| email | string | true | User's email |
+| password | string | true | User's password |
 
 ### **Response** :
 
