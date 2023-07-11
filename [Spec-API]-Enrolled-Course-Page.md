@@ -45,7 +45,7 @@ Search for the course you've signed up for
 
                     "total_record": number,
 
-                    courses:[
+                    "courses":[
 
                                 {
 
@@ -65,7 +65,7 @@ Search for the course you've signed up for
 
                                 }
 
-                           ]
+                             ]
 
                 }
 
