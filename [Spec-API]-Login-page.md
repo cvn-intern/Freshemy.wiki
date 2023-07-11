@@ -10,10 +10,10 @@ Login with email and password
 
 ### **Request body** :
 
-| params | type | required |
-| --- | --- | --- |
-| email | string | true |
-| password | string | true |
+| Params | Type | Required | Description |
+| --- | --- | --- | --- |
+| email | string | true | email of user account |
+| password | string | true | account password |
 
 ### **Response** :
 
