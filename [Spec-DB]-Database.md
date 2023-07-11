@@ -16,7 +16,7 @@ The database is used to store all Freshemy data. More specifically, the database
 - lessons
 
 
-![Untitled](https://github.com/cvn-intern/Freshemy/assets/80274435/05a2e266-736f-4231-bcf7-948b25217b16)
+![Database drawio](https://github.com/cvn-intern/Freshemy/assets/98411776/71db33aa-59e6-4fe1-8ef0-987d72a5e778)
 
 
 **Database Management System (DBMS)**
@@ -46,6 +46,7 @@ Freshemy uses MySql to store and manage data.
 | **created\_at** | **Day of creating account** | **date** |
 | **update\_at** | **Update's day inf (password)** | **date** |
 | **url\_avatar** | **Url of avatar** | **text** |
+| **token** | **Store token to verify Email and forget password** | **text** |
 | **description** | **User's description. This field default is blank. Users can write this when creating an account.** | **text** |
 
 **ratings**
@@ -55,6 +56,7 @@ Freshemy uses MySql to store and manage data.
 | **id (PK)** | **Identifier code** | **AI int** |
 | **course\_id (FK)** | **Id of the assessed course** | **Int** |
 | **user\_id (FK)** | **Id of user create the rating** | **Int** |
+| **score** | **User's course ratings** | **Int** |
 | **content** | **Comment about this course** | **text** |
 | **created\_at** | **Day of create this rating** | **date** |
 
