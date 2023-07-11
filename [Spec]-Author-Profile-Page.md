@@ -14,11 +14,11 @@ User can see author profile with (avatar, name, about, and list of author’s vi
 - Item 1: Author’s avatar
 - Item 2: Author’s name
 - Item 3: Author’s description
-- Item 4: List of author’s video
+- Item 4: Course in list of author’s courses
 
 ## **Operations**
 
-Users can click on item-4 to see detail about this video
+Users can click on item-4 to see course's detail
 
 
 ## **Error**
