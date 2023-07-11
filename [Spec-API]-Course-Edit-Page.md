@@ -31,7 +31,7 @@ This API will change the course thumbnail
 ```json
     {
 
-        "success" : true,
+        "success": true,
 
         "message": string,
 
@@ -51,11 +51,12 @@ This API will change the course thumbnail
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Change successfully | Change thumbnail successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to change the thumbnail of course |
+| 500| Server down | Server is down |
 
 ## **Edit course information**
 
@@ -94,7 +95,7 @@ This API will change the course information
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -115,17 +116,18 @@ This API will change the course information
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Change successfully | Change course information successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to change course information |
+| 500| Server down | Server is down |
 
 ## **Get course information**
 
 ### **Summary** : 
 
-This API will change the course information
+This API will get course information
 
 ### **Endpoint** :
 
@@ -153,7 +155,7 @@ This API will change the course information
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -211,12 +213,13 @@ This API will change the course information
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 404: If the server cannot find the requested resource
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get course detail data successfully, return data |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to get course detail|
+| 404| Can't find requested resource | Course detail data doesn't exist in the database |
+| 500| Server down | Server is down |
 
 ## **Create section**
 
@@ -251,7 +254,7 @@ This API will create a new section
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -272,17 +275,18 @@ This API will create a new section
 }
 ```
 ### **Status code** :
-
-- 201: If successfully created
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Create successfully | Create new section successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to create new section |
+| 500| Server down | Server is down |
 
 ## **Get section**
 
 ### **Summary** : 
 
-This API will select a section based on Id
+This API will select a section based on the Id
 
 ### **Endpoint** :
 
@@ -310,7 +314,7 @@ This API will select a section based on Id
 ```json
     {
 
-        "success" : true,
+        "success": true,
 
         "message": string,
 
@@ -338,12 +342,14 @@ This API will select a section based on Id
 }
 ```
 ### **Status code** :
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get section data successfully, return data |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to get section data|
+| 404| Can't find requested resource | Section data doesn't exist in the database |
+| 500| Server down | Server is down |
 
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 404: If the server cannot find the requested resource
-- 500: If the server is down
 
 ## **Delete section**
 
@@ -377,7 +383,7 @@ This API will delete a section based on Id
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -398,11 +404,12 @@ This API will delete a section based on Id
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Delete successfully | Delete section data successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to delete section |
+| 500| Server down | Server is down |
 
 ## **Update section**
 
@@ -442,7 +449,7 @@ This API will update a section based on Id
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -463,11 +470,12 @@ This API will update a section based on Id
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Update successfully | Update section successfully|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to update section |
+| 500| Server down | Server is down |
 
 ## **Create lesson**
 
@@ -503,7 +511,7 @@ This API will create a lesson for section based on sectionId
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -524,11 +532,12 @@ This API will create a lesson for section based on sectionId
 }
 ```
 ## **Status code** :
-
-- 201: If successfully created
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Create successfully | Create lesson successfully|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to create lesson |
+| 500| Server down | Server is down |
 
 ### **Get lesson**
 
@@ -562,7 +571,7 @@ This API will select a lesson based on id
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -590,12 +599,13 @@ This API will select a lesson based on id
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 404: If the server cannot find the requested resource
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get data successfully | Get lesson data successfully, return data|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to get lesson data |
+| 404| Can't find requested resource | Lesson data doesn't exist in the database |
+| 500| Server down | Server is down |
 
 ## **Update lesson**
 
@@ -657,11 +667,12 @@ This API will update a lesson based on Id
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Update successfully |Update lesson successfully|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to update lesson |
+| 500| Server down | Server is down |
 
 ## **Delete lesson**
 
@@ -695,7 +706,7 @@ This API will delete a lesson based on Id
 ```json
 {
 
-    "success" : true,
+    "success": true,
 
     "message": string,
 
@@ -716,8 +727,9 @@ This API will delete a lesson based on Id
 }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 401: If Unauthorized
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Delete successfully | Delete lesson successfully|
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to delete lesson |
+| 500| Server down | Server is down |
