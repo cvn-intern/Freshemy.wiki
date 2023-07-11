@@ -23,11 +23,11 @@ This API will change user's password
 
 ### **Request body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| current\_password | string | true |
-| new\_password | string | true |
-| comfirm\_password | string | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| current\_password | string | true | Current account password |
+| new\_password | string | true | New password want to change |
+| comfirm\_password | string | Confirm the new password you want to change |
 
 ### **Response** :
 
