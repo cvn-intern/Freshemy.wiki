@@ -22,9 +22,9 @@ This api will change the user's avatar
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| avatar | file | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| avatar | file | true | avatar file |
 
 ### **Response** :
 
@@ -81,11 +81,11 @@ This api will change the user's information
 ```
 ### **Request Body** :
 
-| **params** | **type** | **required** |
-| --- | --- | --- |
-| last\_name | string | true |
-| first\_name | string | true |
-| description | string | true |
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| last\_name | string | true | User's last name |
+| first\_name | string | true | User's first name |
+| description | string | true | User's description |
 
 ### **Response** :
 
