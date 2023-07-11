@@ -20,51 +20,51 @@ This API will select the details of the course
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-        "data":{
+    "data":{
 
-                    "id": number,
+                "id": number,
 
-                    "slug": string,
+                "slug": string,
 
-                    "title": string,
+                "title": string,
 
-                    "categories":[
+                "categories":[
 
-                                    {
+                                {
 
-                                        "id": number
+                                    "id": number
 
-                                        "title": string
+                                    "title": string
 
-                                    }
+                                 }
 
-                               ]
+                             ]
 
-                    "summary": string,
+                "summary": string,
 
-                    "author":{
+                "author":{
 
-                                "first_name": string,
+                            "first_name": string,
 
-                                "last_name": string,
+                            "last_name": string,
 
-                                "id": number
+                            "id": number
 
-                             },
+                         },
 
-                    "ratings": number,
+                "ratings": number,
 
-                    "description": string,
+                "description": string,
 
-                    "sections":[
+                "sections":[
 
                                 {
 
@@ -82,27 +82,27 @@ This API will select the details of the course
 
                                 }
 
-                               ],
+                           ],
 
-                    "created_at": string,
+                "created_at": string,
 
-                    "updated_at": string
+                "updated_at": string
 
-               }
+            }
 
-    }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "statusCode": number
+    "statusCode": number
 
-    }
+}
 ```
 ### **Status code** :
 
@@ -137,21 +137,21 @@ This API will select the course ratings
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-        "data":{
+    "data":{
 
-                    "total_page": number,
+                "total_page": number,
 
-                    "total_record": number
+                "total_record": number
 
-                    "list_ratings":[
+                "list_ratings":[
 
                                     {
 
@@ -169,23 +169,23 @@ This API will select the course ratings
 
                                     }
 
-                                   ],
+                              ],
 
-                }
+           }
 
-    }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 
@@ -208,11 +208,11 @@ This API will register the course for the user
 
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 ### **Request Body** :
 
@@ -224,27 +224,27 @@ This API will register the course for the user
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 
@@ -267,11 +267,11 @@ This API will unsubscribe from the course
 
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 ### **Request Body** :
 
@@ -283,27 +283,27 @@ This API will unsubscribe from the course
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 
@@ -326,11 +326,11 @@ This API will rate the course and comment
 
 - headers:
 ```json
-    {
+{
 
-        "Authorization": "Bearer tokennnnnnnnnn"
+    "Authorization": "Bearer tokennnnnnnnnn"
 
-    }
+}
 ```
 ### **Request Body** :
 
@@ -344,27 +344,27 @@ This API will rate the course and comment
 
 - Success:
 ```json
-    {
+{
 
-        "success" : true,
+    "success" : true,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 - Failure:
 ```json
-    {
+{
 
-        "success": false,
+    "success": false,
 
-        "message": string,
+    "message": string,
 
-        "status_code": number
+    "status_code": number
 
-    }
+}
 ```
 ### **Status code** :
 
