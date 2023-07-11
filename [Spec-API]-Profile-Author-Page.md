@@ -20,7 +20,7 @@ This API will select the basic information of the author (their course list) or 
 ```json
     {
 
-        "success" : true,
+        "success": true,
 
         "message": "string",
 
@@ -73,8 +73,9 @@ This API will select the basic information of the author (their course list) or 
     }
 ```
 ### **Status code** :
-
-- 200: If the request is successful
-- 400: If the request is failed
-- 404: If the server cannot find the requested resource
-- 500: If the server is down
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Get profile successfully | Get profile successfully, return data |
+| 400| Validation failed | Request body field missing |
+| 404| Can't find user data | The server cannot find the requested resource|
+| 500| Server down | Server is down |
