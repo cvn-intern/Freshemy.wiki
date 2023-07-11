@@ -193,8 +193,9 @@ This API will change the course information
 
                             }
 
-                        ]
+                          ]
 
+               }
     }
 ```
 - Failure:
