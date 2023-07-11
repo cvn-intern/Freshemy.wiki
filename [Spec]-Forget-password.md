@@ -2,7 +2,7 @@
 
 ## **Summary**
 
-Users can recover passwords here.
+Users can request reset passwords here.
 
 ## **Forgot password**
 
