@@ -87,7 +87,7 @@ This API will select all the categories
 
 ### **Endpoint** :
 
-- GET: _/api/categories/
+- GET: _/api/categories/_
 
 ### **Request body** :
 
