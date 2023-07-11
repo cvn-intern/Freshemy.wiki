@@ -22,7 +22,7 @@ Users can request reset passwords here.
 ## **Operations**
 
 - Fill your email in item 1, if term violated then item 2 will be shown, border color of item 1 will turn to red
-- When item 1 is filled, click item 3 to get verify link sent to the email. Click the verify link to direct to the reset password page.
+- When item 1 is filled, click item 3 to get verify link sent to the email. Click the verify link to direct to the Reset password page.
 - Click item 4 to go to the Login page
 - Click item 5 to back to the Signup page
 
