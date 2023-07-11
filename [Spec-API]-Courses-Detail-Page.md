@@ -58,7 +58,7 @@ This API will select the details of the course
 
                                 "id": number
 
-                           },
+                             },
 
                     "ratings": number,
 
@@ -82,13 +82,13 @@ This API will select the details of the course
 
                                 }
 
-                            ],
+                               ],
 
                     "created_at": string,
 
                     "updated_at": string
 
-                }
+               }
 
     }
 ```
@@ -169,7 +169,7 @@ This API will select the course ratings
 
                                     }
 
-                                  ],
+                                   ],
 
                 }
 
