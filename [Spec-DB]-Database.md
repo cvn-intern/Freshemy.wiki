@@ -41,6 +41,7 @@ Freshemy uses MySql to store and manage data.
 | **first\_name** | **User's first name** | **varchar(25)** |
 | **last\_name** | **User's last name** | **varchar(25)** |
 | **email** | **User's email** | **varchar(50)** |
+| **password** | **User's password** | **text** |
 | **dob** | **User's day of birth** | **date** |
 | **created\_at** | **Day of creating account** | **date** |
 | **updated\_at** | **Update's day inf (password)** | **date** |
