@@ -15,8 +15,7 @@ The database is used to store all Freshemy data. More specifically, the database
 - sections
 - lessons
 
-
-![database drawio (1)](https://github.com/cvn-intern/Freshemy/assets/98411776/11f7c25a-0c28-415d-9769-338da29c53ce)
+![zzzz drawio](https://github.com/cvn-intern/Freshemy/assets/98411776/9697566d-f0c2-426a-b3c4-7d8707a4468b)
 
 
 **Database Management System (DBMS)**
