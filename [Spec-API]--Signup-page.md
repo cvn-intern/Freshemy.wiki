@@ -16,6 +16,7 @@ Register new account
 | last\_name | string | true | User's last name |
 | email | string | true | User's email |
 | password | string | true | User's password |
+| confirm_password| string | true | Confirm user's password |
 
 ### **Response** :
 
