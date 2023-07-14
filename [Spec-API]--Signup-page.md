@@ -43,5 +43,5 @@ Register new account
 | 201| Sign up successfully | Sign up successfully |
 | 400| Validation failed | Request body field missing|
 | 400| Email already exists| Email already exists|
-| 400| Email already exists| Signup failed|
+| 400| Signup failed| Signup failed|
 | 500| Server down | Server is down |
