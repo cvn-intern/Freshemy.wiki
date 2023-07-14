@@ -39,7 +39,7 @@ Register new account
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Sign up successfully | Sign up successfully |
+| 201| Sign up successfully | Sign up successfully |
 | 400| Validation failed | Request body field missing|
 | 400| Email already exists| Email already exists|
 | 500| Server down | Server is down |
