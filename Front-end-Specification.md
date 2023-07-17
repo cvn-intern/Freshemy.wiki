@@ -16,7 +16,7 @@
 - [16. Course Detail Page [Author]](#16-course-detail-page-author)
 - [17. Create New Course Page](#17-create-new-course-page)
 - [18. Edit Course Detail Page](#18-edit-course-detail-page)
-
+- [19. Watch Video Page](https://github.com/cvn-intern/Freshemy/wiki/%5BSpec%5D-Watch-Video-Page)
 
 # 1. HEADER
 ## **Summary**
