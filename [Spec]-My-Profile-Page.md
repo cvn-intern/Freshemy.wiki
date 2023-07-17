@@ -9,7 +9,7 @@
 
 | **Site position** | Header -> My profile |
 | --- | --- |
-| **Screen** | ![myprofile](https://github.com/cvn-intern/Freshemy/assets/101402004/b72ad9bf-af9c-4d77-9efb-328fed7954a9) |
+| **Screen** |  ![myprofile](https://github.com/cvn-intern/Freshemy/assets/101402004/57b270d9-8ac1-4a91-bb9e-8b31164ebb6b)|
 
 ## **Term**
 
@@ -29,6 +29,8 @@
 - Item 6: Edit button
 - Item 7: Logout button
 - Item 8: About me input
+- Item 9: About me error - this field is hidden by default
+- Item 10: Change avatar button
 
 
 ## **Operations**
@@ -42,6 +44,7 @@
 - When any of item 2, 4, or 8 violated the limit number of characters, item 3, 5, and 9 will be shown
   - The border color of item 2, 4, and 8 will turn red
 - When all items are filled, click item 6 to edit the profile
+- Click item 10 to open the Change image popup
 - Click item 7 to logout
 
 
