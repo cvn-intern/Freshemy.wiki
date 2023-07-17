@@ -2,7 +2,7 @@
 
 ## **Summary**
 
-- Users can select image and save to change image here
+- Users can select an image and save to change image here
 ## **Course Detail Page [User]**
 
 | **Site position** | Header -> My course |
@@ -28,5 +28,6 @@
 ## **Error**
 
 | **Error code** | **Error Message** | **Occur Condition** | **Note** |
-| CHANGE_IMAGE_001 | Wrong file type - jpg, png, jpeg only | When users upload file that has wrong file extension | --- |
-| CHANGE_IMAGE_002 | File too large, file size lower than 4MB only | When users upload file that's too large | --- |
+| --- | --- | --- | --- |
+| CHANGE_IMAGE_001 | Wrong file type - jpg, png, jpeg only | When users upload a file that has wrong file extension | |
+| CHANGE_IMAGE_002 | File too large, file size lower than 4MB only | When users upload a file that's too large | |
