@@ -44,7 +44,7 @@
 - When any of item 2, 4, or 8 violated the limit number of characters, item 3, 5, and 9 will be shown
   - The border color of item 2, 4, and 8 will turn red
 - When all items are filled, click item 6 to edit the profile
-- Click item 10 to open the Change image popup
+- Click item 10 to open the Change image pop-up
 - Click item 7 to logout
 
 
