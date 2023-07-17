@@ -23,7 +23,7 @@ Users can study their enrolled course here
 
 - Click item 1 to navigate to the course's detail page
 - Click item 2 to navigate to author's profile
-- Item 3 will show the video of lesson
+- Item 3 will show the video of lesson, click on item to pause/unpause video
 - Click item 4 to dropdown its lessons
 - Click item 5 to change lesson, lesson's video will be shown at item 3
 
