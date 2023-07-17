@@ -12,7 +12,7 @@
 | --- | --- |
 || All course - search -> Course detail |
 || Enrolled course -> Course detail |
-| **Screen** | ![coursedetailuser](https://github.com/cvn-intern/Freshemy/assets/101402004/ed2bc5f9-f97c-420b-9b52-c9c707b902d3)|
+| **Screen** | ![coursedetailuser](https://github.com/cvn-intern/Freshemy/assets/101402004/d727bca0-c07f-4e29-adc9-4c6a515179cc)|
 
 ## **Item descriptions**
 
@@ -28,6 +28,8 @@
 - Item 10: Vote
 - Item 11: Save vote
 - Item 12: Cancel vote
+- Item 13: Learn now button
+- Item 14: Author's name label
 
 
 
@@ -47,6 +49,8 @@
     + Then click item 11 to save vote.
     + Or click item 12 to end vote operation.
 -  When user click item 6, user become not-attendee, item 5, 6 will turn to 8
+- Click item 13 to navigate to Watch video page
+- Click item 14 to navigate to Author's profile page
 
 ## **Error**
 
