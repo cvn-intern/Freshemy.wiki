@@ -255,8 +255,8 @@ This API will register the course for the user
 | 400| Bad request | Bad request |
 | 400| Course id is required |  Course id in request body is missing  |
 | 400| Course id must be a number | Course id in request body is not a number |
-| 401| Unauthorized | Unauthorized to subscribe course |
-| 500| Server down | Server is down |
+| 401| You don't have authorize | Unauthorized to subscribe course |
+| 500| Internal Server | Server is down |
 
 ## **Unsubscribe course**
 
@@ -314,11 +314,11 @@ This API will unsubscribe from the course
 | Status code | Message | Description|
 | --- | --- | --- |
 | 200| Unsubscribe successfully | Unsubscribe course successfully|
-| 400| Bad request | Request body field missing|
+| 400| Bad request | Bad request |
 | 400| Course id is required |  Course id in request body is missing  |
 | 400| Course id must be a number | Course id in request body is not a number |
-| 401| Unauthorized | Unauthorized to unsubscribe course|
-| 500| Server down | Server is down |
+| 401| You don't have authorize | Unauthorized to subscribe course |
+| 500| Internal Server | Server is down |
 
 ## **Rating course**
 
