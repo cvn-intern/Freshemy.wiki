@@ -8,7 +8,7 @@ Users can create new accounts here
 
 | **Site position** | Login/Homepage -> Signup |
 | --- | --- |
-| **Screen** |![signup](https://github.com/cvn-intern/Freshemy/assets/101402004/c5be5f09-a2a7-467e-abe4-64a359bc0bc7) |
+| **Screen** |![Signup](https://github.com/cvn-intern/Freshemy/assets/83505991/63d2c158-488c-4154-9d9e-0f4a7b897206)|
 
 ## **Term**
 
@@ -31,8 +31,10 @@ Users can create new accounts here
 - Item 6: Error email- this field is hidden by default
 - Item 7: Password input
 - Item 8: Error password - this field is hidden by default
-- Item 9: Create account button
-- Item 10: Login link
+- Item 9: Confirm password input
+- Item 10: Error confirm password - this field is hidden by default
+- Item 11: Create account button
+- Item 12: Login link
 
 ## **Operations**
 
@@ -41,9 +43,10 @@ Users can create new accounts here
 - Fill email in item 5, if the email is invalid then item 6 will be shown
 - Fill password in item 7, if the password is weak then item 8 will be shown
 - When any of items 1, 3, 5, and 7 violate the limit number of characters, items 2, 4, 6, and 8 will be shown, and the border color of items 1, 3, 5, and 7 will change to red 
-- When all items are filled, click item 9 to create an account
-  - If click item 9 when the email has already existed in the user table, item 6 will be shown
-- Click item 10 to back to the Login page
+- Filled again the password in item 9, if the confirm password is not match the password input, item-10 will be shown
+- When all items are filled, click item 11 to create an account
+  - If click item 11 when the email has already existed in the user table, item 6 will be shown
+- Click item 12 to back to the Login page
 
 
 ## **Error**
@@ -56,3 +59,4 @@ Users can create new accounts here
 | SIGN_UP_004 | Invalid email | When the email is wrong formatted | New error message |
 | SIGN_UP_005 | Weak password | When the password isn’t strong enough (not satisfied the password term) | New error message |
 | SIGN_UP_006 | Too many characters | When terms about character limit is violated | New error message |
+| SIGN_UP_007 | Does not match the password | Confirm password is not match password | New error message |
