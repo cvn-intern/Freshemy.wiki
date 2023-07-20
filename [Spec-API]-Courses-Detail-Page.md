@@ -110,7 +110,7 @@ This API will select the details of the course
 | 200| Get data successfully | Get course detail data successfully, return data|
 | 400| Bad request | Bad request |
 | 404| Can't find requested resource| Course detail data doesn't exist in the database |
-| 500| Server down | Server is down |
+| 500| Internal Server | Server is down |
 
 ## **Get list ratings of course**
 
@@ -194,7 +194,7 @@ This API will select the course ratings
 | 200| Get data successfully | Get course rating data successfully, return data|
 | 400| Validation failed | Request body field missing|
 | 404| Cannot find requested resource| Course rating data doesn't exist in the database |
-| 500| Server down | Server is down |
+| 500| Internal Server | Server is down |
 
 ## **Register course**
 
@@ -255,7 +255,7 @@ This API will register the course for the user
 | 400| Bad request | Bad request |
 | 400| Course id is required |  Course id in request body is missing  |
 | 400| Course id must be a number | Course id in request body is not a number |
-| 401| You don't have authorize | Unauthorized to subscribe course |
+| 401| You don't have authorization | Unauthorized to subscribe course |
 | 500| Internal Server | Server is down |
 
 ## **Unsubscribe course**
@@ -317,7 +317,7 @@ This API will unsubscribe from the course
 | 400| Bad request | Bad request |
 | 400| Course id is required |  Course id in request body is missing  |
 | 400| Course id must be a number | Course id in request body is not a number |
-| 401| You don't have authorize | Unauthorized to subscribe course |
+| 401| You don't have authorization | Unauthorized to subscribe course |
 | 500| Internal Server | Server is down |
 
 ## **Rating course**
@@ -379,5 +379,5 @@ This API will rate the course and comment
 | --- | --- | --- |
 | 200| Rate successfully | Rate course successfully|
 | 400| Validation failed | Request body field missing|
-| 401| Unauthorized | Unauthorized to rate course |
-| 500| Server down | Server is down |
+| 401| You don't have authorization| Unauthorized to rate course |
+| 500| Internal Server | Server is down |
