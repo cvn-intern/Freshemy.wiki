@@ -41,33 +41,37 @@ This API is used to search your own courses
 
     "data":{
 
-    "total_page": number,
+        "total_page": number,
 
-    "total_record": number,
+        "total_record": number,
 
-    "courses":[
+        "courses":[
 
-                {
+                    {
 
-                    "id": number,
+                        "id": number,
 
-                    "title": string,
+                        "title": string,
 
-                    "summary": string,
+                        "summary": string,
 
-                    "rate": number
+                        "thumbnail": string,
 
-                    "author": string
+                        "rate": number
 
-                    "category": array
+                        "author": string
 
-                    "number_section": number,
+                        "category": array
 
-                    "slug": string
+                        "number_section": number,
 
-                }
+                        "slug": string
 
-              ]
+                    }
+
+                  ]
+
+        }
 
 }
 ```
@@ -87,10 +91,9 @@ This API is used to search your own courses
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Get data successfully | Get the list of courses data successfully, return data|
-| 400| Validation failed | Request body field missing|
-| 401| Unauthorized | Unauthorized to get data |
-| 500| Server down | Server is down |
+| 200| Search My Course Successfully | Search My Course Successfully successfully, return data|
+| 401| You don't have authorize | Unauthorized to get data |
+| 500| Internal Server | Server is down |
 
 ## **Delete My Courses**
 
@@ -148,8 +151,7 @@ This API will delete your course
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Delete successfully | Delete course successfully|
-| 400| Validation failed | Request body field missing|
-| 401| Unauthorized | Unauthorized to delete course |
-| 404| Can't find resource| Course data doesn't exist in the database |
-| 500| Server down | Server is down |
+| 200| Course Deleted Successfully | Delete course successfully|
+| 401| You don't have authorize | Unauthorized to delete course |
+| 404| Course Not Found| Course data doesn't exist in the database |
+| 500| Internal Server | Server is down |
