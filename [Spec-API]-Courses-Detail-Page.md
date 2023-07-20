@@ -62,6 +62,8 @@ This API will select the details of the course
 
                 "ratings": number,
 
+                "thumbnail": string,
+
                 "description": string,
 
                 "sections":[
@@ -86,7 +88,9 @@ This API will select the details of the course
 
                 "created_at": string,
 
-                "updated_at": string
+                "updated_at": string,
+
+                "status": boolean
 
             }
 
