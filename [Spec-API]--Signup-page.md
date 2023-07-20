@@ -40,8 +40,9 @@ Register new account
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 201| Sign up successfully | Sign up successfully |
+| 200| Signup successfully, please check your email | Sign up successfully, the mail is sent to user's email to verify the account |
 | 400| Validation failed | Request body field missing|
+| 400| Email sending failed, please login to the account you just registered to be sent confirmation email again | Failed to send verification mail to user email |
 | 400| Email already exists| Email already exists|
-| 400| Signup failed| Signup failed|
-| 500| Server down | Server is down |
+| 400| Signup failed | Signup failed|
+| 500| Internal Server | Server is down |
