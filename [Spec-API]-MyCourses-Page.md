@@ -92,7 +92,6 @@ This API is used to search your own courses
 | Status code | Message | Description|
 | --- | --- | --- |
 | 200| Search My Course Successfully | Search My Course Successfully successfully, return data|
-| 401| You don't have authorize | Unauthorized to get data |
 | 500| Internal Server | Server is down |
 
 ## **Delete My Courses**
@@ -152,6 +151,6 @@ This API will delete your course
 | Status code | Message | Description|
 | --- | --- | --- |
 | 200| Course Deleted Successfully | Delete course successfully|
-| 401| You don't have authorize | Unauthorized to delete course |
+| 401| You don't have authorization | Unauthorized to delete course |
 | 404| Course Not Found| Course data doesn't exist in the database |
 | 500| Internal Server | Server is down |
