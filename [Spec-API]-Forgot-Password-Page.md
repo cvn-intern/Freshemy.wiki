@@ -36,10 +36,10 @@
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Request successfully | Login successfully, return data |
-| 400| Validation fail | Request body field missing|
-| 404| Invalid email | The email doesn't exist in the database |
-| 500| Server down | Server is down |
+| 200| Sent a verification code to your email | A reset password link is sent to the user's email |
+| 400| Bad request | Bad request |
+| 404| Email does not exist | Input email doesn't exist in the database|
+| 500| Internal Server | Server is down |
 
 ## **Reset Password**
 
@@ -78,7 +78,8 @@
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Sent a verification code to your email | A reset password link is sent to the user's email |
-| 400| Bad request | Bad request |
-| 404| Email does not exist | Input email doesn't exist in the database|
+| 200| Request successfully | Reset password successfully |
+| 400| Validation fail | Request body field missing|
+| 404| You don't have authorization | Unauthorized to change password |
 | 500| Internal Server | Server is down |
+
