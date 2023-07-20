@@ -58,6 +58,8 @@ This API will change user's password
 | Status code | Message | Description|
 | --- | --- | --- |
 | 200| Change password successfully | Change password successfully |
-| 400| Validation failed | Request body field missing |
+| 400| Bad request | Bad request |
+| 400| Wrong password | Current password is wrong |
+| 404| User is not found  | User doesn't exist in database |
 | 401| Unauthorized | Invalid token |
-| 500| Server down | Server is down |
+| 500| Internal Server | Server is down |
