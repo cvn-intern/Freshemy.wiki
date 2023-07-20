@@ -258,7 +258,14 @@ This API will create a new section
 
     "message": string,
 
-    "status\_code": number,
+    "status_code": number,
+
+    "data": {
+               "id": number,
+               "title": string,
+               "course_id": number,
+
+            }
 
 }
 ```
@@ -516,6 +523,12 @@ This API will create a lesson for section based on sectionId
     "message": string,
 
     "status_code": number,
+
+    "data": {
+               "id": number,
+               "title": string,
+               "section_id": number,
+            }
 
 }
 ```
