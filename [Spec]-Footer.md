@@ -8,7 +8,7 @@ The footer of the page contains information from the web.
 
 | **Site position** | All Page |
 | --- | --- |
-| **Screen** |![Footer](https://github.com/cvn-intern/Freshemy/assets/84017841/7b75184a-c20d-4a3f-b096-7c07379e523d) |
+| **Screen** |![Footer](https://github.com/cvn-intern/Freshemy/assets/84017841/28e68273-9154-47cd-a55a-4e99a85d18ef)|
 
 ## **Item descriptions**
 
