@@ -13,7 +13,7 @@
 | **Site position** | Homepage -> Course detail |
 | --- | --- |
 || All course - search -> Course detail |
-| **Screen** |![header-not-login-Course detail (GUEST)](https://github.com/cvn-intern/Freshemy/assets/83505991/cf143afc-6e48-4330-a0e9-9737a18da59f)|
+| **Screen** |![coursedetailguest](https://github.com/cvn-intern/Freshemy/assets/101402004/a155e626-186d-41d2-ae02-1613749f73f8) |
 
 ## **Term**
 
@@ -26,6 +26,7 @@
 - Item 4: Get it button
 - Item 5: Description section: More specific description
 - Item 6: Information of course 
+- Item 7: Author's name label
 
 
 ## **Operations**
@@ -36,7 +37,7 @@
 - When click item 2, guest will go to lesson’s detail, contain preview video of that lesson and detail of lesson
 - Item 3 will be the comment section, guest can read comments of subscribers of the course here, each comment will have the user name, avatar, comment and comment date, rating
 - When guest click item 4, go to Login page
-
+- When guest click item 7, go to Author profile page
 
 
 ## **Error**
