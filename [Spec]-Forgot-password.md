@@ -8,7 +8,7 @@ Users can request reset passwords here.
 
 | **Site position** | Login -> Forget password |
 | --- | --- |
-| **Screen** |![forgotpassword](https://github.com/cvn-intern/Freshemy/assets/101402004/3f9d6d99-0c4f-46ae-b20b-f209b76d4584) |
+| **Screen** |![header-not-login-Forgot password](https://github.com/cvn-intern/Freshemy/assets/83505991/6b78420e-3210-487a-8404-e483d6f9d16f)|
 
 ## **Item descriptions**
 
