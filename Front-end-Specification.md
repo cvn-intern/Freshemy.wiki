@@ -66,7 +66,7 @@ The footer of the page contains information from the web.
 
 | **Site position** | All Page |
 | --- | --- |
-| **Screen** |![image](https://github.com/cvn-intern/Freshemy/assets/84017841/0bf14820-55fa-4e5b-9171-9180bda6b060)|
+| **Screen** |![Footer](https://github.com/cvn-intern/Freshemy/assets/84017841/0bf14820-55fa-4e5b-9171-9180bda6b060)|
 
 ## **Item descriptions**
 
