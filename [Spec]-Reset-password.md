@@ -8,7 +8,7 @@ Users can reset passwords here.
 
 | **Site position** | Verify link -> Reset password |
 | --- | --- |
-| **Screen** |![resetpassword](https://github.com/cvn-intern/Freshemy/assets/101402004/2d034001-5abc-43ba-b0cd-a0b49532aabe)|
+| **Screen**| ![header-not-login-reset password](https://github.com/cvn-intern/Freshemy/assets/83505991/686cfdb9-bb37-4f70-8c84-e0bcc02737c3) |
 
 ## **Term**
 
