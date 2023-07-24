@@ -12,7 +12,7 @@
 | --- | --- |
 || All course - search -> Course detail |
 || Enrolled course -> Course detail |
-| **Screen** | ![coursedetailuser](https://github.com/cvn-intern/Freshemy/assets/101402004/d727bca0-c07f-4e29-adc9-4c6a515179cc)|
+| **Screen** | ![coursedetailuser](https://github.com/cvn-intern/Freshemy/assets/101402004/0f520ac0-c2ca-4492-8764-96b0a57aba25) |
 
 ## **Item descriptions**
 
