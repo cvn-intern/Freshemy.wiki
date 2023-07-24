@@ -66,15 +66,20 @@ The footer of the page contains information from the web.
 
 | **Site position** | All Page |
 | --- | --- |
-| **Screen** | ![header-not-login-Footer](https://github.com/cvn-intern/Freshemy/assets/83505991/77378a8b-71fa-47a8-abc5-7893722b5e18)|
+| **Screen** |![image](https://github.com/cvn-intern/Freshemy/assets/84017841/0bf14820-55fa-4e5b-9171-9180bda6b060)|
 
 ## **Item descriptions**
 
 - Item-1: Logo of the website
-- Item-2: The copyright
+- Item-2: The copyright by Freshemy
+- Item-3: About us
+- Item-4: Contact
+- Item-5: Icon of social media
 
 ## **Operations**
-
+- Click to the Item-3 will show information of abouts us.
+- Click to the Item-4 will show information of contact us.
+- Click to the Item-5 will navigate to Freshemy's social media like Twitter, Youtube, Facebook. 
 
 ## **Error**
 
