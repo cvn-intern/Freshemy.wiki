@@ -8,7 +8,7 @@ Users can change their password here
 
 | **Site position** | Header -> Change password |
 | --- | --- |
-| **Screen** |![changepassword](https://github.com/cvn-intern/Freshemy/assets/101402004/beb5f1eb-bfbe-44c6-bc91-f24425b0f5ce) |
+| **Screen** | ![changepassword](https://github.com/cvn-intern/Freshemy/assets/101402004/f90283f6-b94c-44b5-92fa-c7294fc2f281) |
 
 ## **Term**
 
@@ -46,5 +46,6 @@ Users can change their password here
 | --- | --- | --- | --- |
 | CHANGE_PASSWORD_001| Weak password | When the password isn’t strong enough (not satisfied the password term) | New error message |
 | CHANGE_PASSWORD_002| Wrong password | When input of item 1 is wrong | New error message |
-| CHANGE_PASSWORD_003| Must be the same with new password | When input of item 5 is different from item 3 | New error message |
+| CHANGE_PASSWORD_003| Confirm password must be the same with new password | When input of item 5 is different from item 3 | New error message |
 | CHANGE_PASSWORD_004| Required input | When inputs are blank | New error message |
+| CHANGE_PASSWORD_004| Password is too long | When new password is too long | New error message |
