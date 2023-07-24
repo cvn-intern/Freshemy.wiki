@@ -13,13 +13,13 @@
 || All course - search -> Course detail |
 || Enrolled course -> Course detail |
 || My course -> Course detail |
-| **Screen** | ![Course Detail Page [Author]](https://github.com/cvn-intern/Freshemy/assets/70811800/c70533a8-0f03-4ca8-b9c9-ee448937dedd)|
+| **Screen** | ![coursedetail author](https://github.com/cvn-intern/Freshemy/assets/101402004/29710f3e-4132-4193-a260-515f157c97a1) |
 
 ## **Item descriptions**
 
 - Item 1: Description section: More specific description
-- Item 2: Lessons of each section
-- Item 3: Each section of course  
+- Item 2: Each section of course  
+- Item 3: Lessons of each section
 - Item 4: Comment section
 - Item 5: Edit button
 - Item 6: Delete button
