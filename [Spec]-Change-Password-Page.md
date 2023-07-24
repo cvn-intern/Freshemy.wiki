@@ -48,4 +48,4 @@ Users can change their password here
 | CHANGE_PASSWORD_002| Wrong password | When input of item 1 is wrong | New error message |
 | CHANGE_PASSWORD_003| Confirm password must be the same with new password | When input of item 5 is different from item 3 | New error message |
 | CHANGE_PASSWORD_004| Required input | When inputs are blank | New error message |
-| CHANGE_PASSWORD_004| Password is too long | When new password is too long | New error message |
+| CHANGE_PASSWORD_005| Password is too long | When new password is too long | New error message |
