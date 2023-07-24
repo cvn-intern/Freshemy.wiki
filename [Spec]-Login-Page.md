@@ -8,7 +8,7 @@ Users can login to the website with their account.
 
 | **Site position** | Homepage \> Login |
 | --- | --- |
-| **Screen**|![header-not-login-Login](https://github.com/cvn-intern/Freshemy/assets/83505991/435271b1-5dd9-44e5-afcc-6842348e7bea)|
+| **Screen**|![Login Page](https://github.com/cvn-intern/Freshemy/assets/84017841/155429da-11b1-4c96-ac9b-5b3b219bc619)|
 
 ## **Term**
 
