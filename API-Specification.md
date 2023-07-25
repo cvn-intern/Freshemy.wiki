@@ -11,3 +11,4 @@
 - [11. My profile](https://github.com/cvn-intern/Freshemy/wiki/%5BSpec-API%5D-My-Profile-Page)
 - [12. Author profile](https://github.com/cvn-intern/Freshemy/wiki/%5BSpec-API%5D-Profile-Author-Page)
 - [13. Change password](https://github.com/cvn-intern/Freshemy/wiki/%5BSpec-API%5D-Change-Password)
+- [14. Watch video page](https://github.com/cvn-intern/Freshemy/wiki/%5BSpec-API%5D-Watch-Video-Page)
