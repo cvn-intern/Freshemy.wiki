@@ -132,7 +132,7 @@ Users can create new accounts here
 
 | **Site position** | Login/Homepage -> Signup |
 | --- | --- |
-| **Screen** | ![Signup Page](https://github.com/cvn-intern/Freshemy/assets/70811800/753d1ec9-0189-482a-91a5-489964f93bfa)|
+| **Screen** |![Sign Up Page](https://github.com/cvn-intern/Freshemy/assets/84017841/16d62bcd-1869-4bd4-a2a5-ad0a75889478)|
 
 ## **Term**
 
@@ -142,6 +142,7 @@ Users can create new accounts here
 || Email has to be unique |
 || Lower than 25 characters |
 | Password | Password has to be strong (8-15 characters, including number, upper, lower, special) |
+| Confirm Password | Confirm Password has to be strong (8-15 characters, including number, upper, lower, special) |
 | First name | Lower than 15 characters |
 | Last name | Lower than 15 characters |
 
@@ -154,9 +155,11 @@ Users can create new accounts here
 - Item 5: Email input 
 - Item 6: Error email- this field is hidden by default
 - Item 7: Password input
-- Item 8: Error password - this field is hidden by default
-- Item 9: Create account button
-- Item 10: Login link
+- Item 8: Error password, Weak password - this field is hidden by default
+- Item 9: Confirm password input 
+- Item 10: Wrong confirm password - this field is hidden by default
+- Item 11: Create account button
+- Item 12: Login link
 
 ## **Operations**
 
@@ -164,10 +167,11 @@ Users can create new accounts here
 - Fill the last name in item 3, if item 3 isn’t filled then item 4 will be shown
 - Fill email in item 5, if email is invalid then item 6 will be shown
 - Fill password in item 7, if password is weak then item 8 will be shown
-- When any of items 1, 3, 5, 7 violated the limit number of characters, items 2, 4, 6, 8 will be shown, and the border color of items 1, 3, 5,7 will change to red 
-- When all items are filled, click item 9 to create an account
-  - If click item 9 when email has already existed in the user table, item 6 will be shown
-- Click item 10 to back to the Login page
+- Fill confirm password in item 9, if wrong confirm password then item 10 will be shown
+- When any of items 1, 3, 5, 7 and 9 violated the limit number of characters, items 2, 4, 6, 8 and 10 will be shown, and the border color of items 1, 3, 5, 7 and 9 will change to red 
+- When all items are filled, click item 11 to create an account
+  - If click item 11 when email has already existed in the user table, item 6 will be shown
+- Click item 12 to back to the Login page
 
 
 ## **Error**
