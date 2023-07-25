@@ -807,7 +807,7 @@ Users who have already been logged in can create a new course and upload the man
 
 | **Site position** | Course detail (author) -> Edit course |
 | --- | --- |
-| **Screen** | ![editcourse](https://github.com/cvn-intern/Freshemy/assets/101402004/20cf03e2-47b4-4d9b-a113-e98ece25ce07)|
+| **Screen** |![editcourse](https://github.com/cvn-intern/Freshemy/assets/101402004/12653fdd-0ec2-4a48-b5c7-9b12beeddc0d) |
 
 ## **Item descriptions**
 
@@ -834,8 +834,6 @@ Users who have already been logged in can create a new course and upload the man
 - Item 21: Cancel edit section’s name button 
 - Item 22: Edit lesson button
 - Item 23: Delete lesson button
-- Item 24: Error description - this field is hidden by default
-- Item 25: Error new section’s name - this field is hidden by default
 
 
 
@@ -853,7 +851,7 @@ Users who have already been logged in can create a new course and upload the man
 - Item 9 to save change to course delta
 - Item 10 will cancel edit detail operation
 - Fill item 11 with new section’s name
-- Click item 12 to add new section to course, if item 11 blank when clicked then item 25 will be shown
+- Click item 12 to add new section to course
 - Click item 13 to show list of item 14
 - Click item 15 to go show pop-up add lesson/video
 - Click item 16 to show pop-up edit section’s name
