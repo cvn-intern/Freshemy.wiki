@@ -8,7 +8,7 @@
 
 | **Site position** | Header -> My course |
 | --- | --- |
-| **Screen** | ![mycourse](https://github.com/cvn-intern/Freshemy/assets/101402004/04bf5196-60da-46a4-9d82-37802b62c88b)|
+| **Screen** | ![My Course Page](https://github.com/cvn-intern/Freshemy/assets/84017841/0da515a5-c5a2-4abe-b7ca-b9197ac1c291)|
 
 
 ## **Item descriptions**
