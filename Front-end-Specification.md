@@ -566,7 +566,7 @@ Users can see all their enrolled courses.
 
 | **Site position** | Header -> My course |
 | --- | --- |
-| **Screen** |![My Course Page](https://github.com/cvn-intern/Freshemy/assets/84017841/fe4074f7-7fc2-4337-86e2-43a0e1ed8300)|
+| **Screen** |![My Course Page](https://github.com/cvn-intern/Freshemy/assets/84017841/0da515a5-c5a2-4abe-b7ca-b9197ac1c291)|
 ## **Item descriptions**
 
 - Item 1: Search my course.
