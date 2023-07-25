@@ -807,7 +807,7 @@ Users who have already been logged in can create a new course and upload the man
 
 | **Site position** | Course detail (author) -> Edit course |
 | --- | --- |
-| **Screen** |![editcourse](https://github.com/cvn-intern/Freshemy/assets/101402004/12653fdd-0ec2-4a48-b5c7-9b12beeddc0d) |
+| **Screen** | ![editcourse](https://github.com/cvn-intern/Freshemy/assets/101402004/c2f84c3b-320c-4226-990b-18a54b367e3b) |
 
 ## **Item descriptions**
 
@@ -834,7 +834,8 @@ Users who have already been logged in can create a new course and upload the man
 - Item 21: Cancel edit section’s name button 
 - Item 22: Edit lesson button
 - Item 23: Delete lesson button
-
+- Item 24: Confirm delete button
+- Item 24: Cancel delete button
 
 
 
@@ -858,9 +859,13 @@ Users who have already been logged in can create a new course and upload the man
     + Fill section’s name into item 18
     + Click item 20 to save, if click when 18 is blank then item 19 will be shown
     + Click item 21 to cancel edit section’s name
-    + Click item 17 to delete the section
+    + Click item 17 to delete the section, the delete popup will appear
+        * Click item 24 to confirm delete 
+        * Click item 25 to cancel delete
 - Click item 22 to edit lesson
-- Click item 23 to delete lesson
+- Click item 23 to delete lesson, the delete popup will appear
+    + Click item 24 to confirm delete 
+    + Click item 25 to cancel delete
 
 
 ## **Error**
