@@ -132,7 +132,7 @@ Users can create new accounts here
 
 | **Site position** | Login/Homepage -> Signup |
 | --- | --- |
-| **Screen** |![Sign Up Page](https://github.com/cvn-intern/Freshemy/assets/84017841/16d62bcd-1869-4bd4-a2a5-ad0a75889478)|
+| **Screen** |![Sign Up Page](https://github.com/cvn-intern/Freshemy/assets/84017841/a9227a3e-ea90-4b02-a985-55f162c1e066)|
 
 ## **Term**
 
