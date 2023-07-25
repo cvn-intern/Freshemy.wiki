@@ -8,7 +8,7 @@ Users can create new accounts here
 
 | **Site position** | Login/Homepage -> Signup |
 | --- | --- |
-| **Screen** |![Signup](https://github.com/cvn-intern/Freshemy/assets/83505991/63d2c158-488c-4154-9d9e-0f4a7b897206)|
+| **Screen** |![Sign Up Page](https://github.com/cvn-intern/Freshemy/assets/84017841/487f66b0-2ed0-47ae-83dc-bea156afce5c)|
 
 ## **Term**
 
