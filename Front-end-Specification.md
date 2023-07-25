@@ -196,7 +196,7 @@ Users can login to the website with their account.
 
 | **Site position** | Homepage \> Login |
 | --- | --- |
-| **Screen**|![Login Page](https://github.com/cvn-intern/Freshemy/assets/84017841/155429da-11b1-4c96-ac9b-5b3b219bc619)|
+| **Screen**|![Login Page](https://github.com/cvn-intern/Freshemy/assets/84017841/83705993-abbf-4d75-886a-d2fe2ac73c8e)|
 
 ## **Term**
 
@@ -566,7 +566,7 @@ Users can see all their enrolled courses.
 
 | **Site position** | Header -> My course |
 | --- | --- |
-| **Screen** |![mycourse](https://github.com/cvn-intern/Freshemy/assets/101402004/49864977-af53-4033-a0e2-eb62acf80727)|
+| **Screen** |![My Course Page](https://github.com/cvn-intern/Freshemy/assets/84017841/fe4074f7-7fc2-4337-86e2-43a0e1ed8300)|
 ## **Item descriptions**
 
 - Item 1: Search my course.
