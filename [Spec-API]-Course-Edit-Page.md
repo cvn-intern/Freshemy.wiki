@@ -569,7 +569,7 @@ This API will create a lesson for section based on sectionId
 
 | **Params** | **Type** | **Required** | **Description** |
 | --- | --- | --- | --- |
-| video | file | true | video files of the lesson |
+| video(max: 100MB) | file | true, (file type : mp4,mov,mkv) | video files of the lesson |
 | title | string | true | title of lesson |
 | section\_id | number | true | section identifier |
 
@@ -608,7 +608,7 @@ This API will create a lesson for section based on sectionId
 ## **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Create successfully | Create lesson successfully|
+| 201| Create successfully | Create lesson successfully|
 | 400| Validation failed | Request body field missing|
 | 401| Unauthorized | Unauthorized to create lesson |
 | 500| Server down | Server is down |
@@ -712,7 +712,7 @@ This API will update a lesson based on Id
 | **Params** | **Type** | **Required** | **Description** |
 | --- | --- | --- | --- |
 | title | string | true | title of lesson |
-| video | file | true | video files of the course |
+| video(max: 100MB) | file, (file type: mp4, mov, mkv) | true | video files of the course |
 
 **Response** :
 
