@@ -45,13 +45,13 @@ This API will select and then filter, sort, and search based on the params passe
 
                                 "author":{
 
-                                "first_name": string,
+                                    "first_name": string,
 
-                                "last_name": string,
+                                    "last_name": string,
 
-                                "id": number
+                                    "id": number
 
-                            },
+                                },
 
                                 "rate": number,
 
