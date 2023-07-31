@@ -4,11 +4,11 @@
 
 ### **Summary** : 
 
-This API will change the course thumbnail
+This API will upload image to cloudinary
 
 ### **Endpoint** :
 
-- PATCH: _/api/courses/change-thumbnail_
+- POST: _/api/filestorage/
 
 **Header :**
 
@@ -22,8 +22,8 @@ This API will change the course thumbnail
 
 | **Params** | **Type** | **Required** | **Description** |
 | --- | --- | --- | --- |
-| course\_id | number | true | course identifier |
-| thumbnail | file | true | course thumbnail file |
+| upload_preset | string | true | preset of cloudinary |
+| thumbnail | file(max: 4MB) | true | course thumbnail file |
 
 ### **Response** :
 
@@ -53,9 +53,9 @@ This API will change the course thumbnail
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Change successfully | Change thumbnail successfully |
+| 201| Upload image successfully | Upload image successfully |
 | 400| Validation failed | Request body field missing|
-| 401| Unauthorized | Unauthorized to change the thumbnail of course |
+| 401| Unauthorized | Unauthorized to upload the thumbnail of course |
 | 500| Server down | Server is down |
 
 ## **Edit course information**
@@ -88,6 +88,7 @@ This API will change the course information
 | summary | string | true | summary of course |
 | description | string | true | description of course |
 | categories | array\<int\> | true | list category of course |
+| thumbnail | string | true | Url of thumbnail |
 
 ### **Response** :
 
@@ -100,6 +101,87 @@ This API will change the course information
     "message": string,
 
     "status_code": number
+
+}
+```
+- Failure:
+```json
+{
+
+    "success": false,
+
+    "message": string,
+
+    "status_code": number
+
+}
+```
+### **Status code** :
+| Status code | Message | Description|
+| --- | --- | --- |
+| 200| Change successfully | Change course information successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to change course information |
+| 500| Server down | Server is down |
+
+## **Get Section and lesson by course id**
+
+### **Summary** : 
+
+This API will select the sections and lessons that belong to that course id
+
+**Endpoint** :
+
+- GET: _/api/courses/{course_id}/section
+
+**Header :**
+
+- headers:
+```json
+    {
+
+        "Authorization": "Bearer tokennnnnnnnnn"
+
+    }
+```
+### **Request Params** :
+
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| course\_id | number | true | course identifier |
+
+### **Response** :
+
+- Success:
+```json
+{
+
+    "success": true,
+
+    "message": string,
+
+    "status_code": number,
+    "data":{
+         "sections":[
+
+                           {
+
+                                "title": string,
+
+                                "updated_at": string,
+
+                                "lessons": [
+
+                                         "title": string,
+
+                                         "url_video": string
+
+                                 ]
+
+                          }
+
+                  ]
+             }
 
 }
 ```
@@ -176,27 +258,6 @@ This API will get course information
                 "description": string,
 
                 "title": string,
-
-                "sections":[
-
-                            {
-
-                                "title": string,
-
-                                "updated_at": string,
-
-                                "lessons": [
-
-                                            "title": string,
-
-                                            "url_video": string
-
-                                          ]
-
-                            }
-
-                          ]
-
            }
 }
 ```
@@ -284,7 +345,7 @@ This API will create a new section
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Create successfully | Create new section successfully |
+| 201| Create successfully | Create new section successfully |
 | 400| Validation failed | Request body field missing|
 | 401| Unauthorized | Unauthorized to create new section |
 | 500| Server down | Server is down |
