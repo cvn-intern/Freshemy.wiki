@@ -1,5 +1,77 @@
 # **My Profile Page API**
 
+## **Post thumbnail to cloudinary**
+
+### **Summary** : 
+
+This API will upload image to cloudinary
+
+### **Endpoint** :
+
+- POST: _/api/filestorage/
+
+**Header :**
+
+- headers:
+```json
+{
+    "Authorization": "Bearer tokennnnnnnnnn"
+}
+```
+### **Request Body** :
+
+| **Params** | **Type** | **Required** | **Description** |
+| --- | --- | --- | --- |
+| upload_preset | string | true | preset of cloudinary |
+| thumbnail | file(max: 4MB) | true | course thumbnail file |
+
+### **Response** :
+
+- Success:
+```json
+    {
+
+        "success": true,
+
+        "message": string,
+
+        "status_code": number,
+
+        "data": {
+
+                "public_id":string,
+
+                "width": number,
+
+                "height": number,
+
+                "url": string,
+
+                "secure_url": string                
+        }
+    }
+```
+- Failure:
+```json
+{
+
+    "success": false,
+
+    "message": string,
+
+    "status_code": number
+
+}
+```
+### **Status code** :
+| Status code | Message | Description|
+| --- | --- | --- |
+| 201| Upload image successfully | Upload image successfully |
+| 400| Validation failed | Request body field missing|
+| 401| Unauthorized | Unauthorized to upload the thumbnail of course |
+| 500| Server down | Server is down |
+
+
 ## **Edit user avatar**
 
 ### **Summary** : 
@@ -24,7 +96,7 @@ This api will change the user's avatar
 
 | **Params** | **Type** | **Required** | **Description** |
 | --- | --- | --- | --- |
-| avatar | file | true | avatar file |
+| thumbnail | string | true | url of image |
 
 ### **Response** :
 
