@@ -18,6 +18,7 @@ This API will select and then filter, sort, and search based on the params passe
 | keyword | string | false | keywords to search |
 | category | int | false | category id to filter |
 | sort_by | string | false | keywords to sort (newest, attendee) |
+| rating | number | false | rating score to filter |
 
 ### **Response** :
 
