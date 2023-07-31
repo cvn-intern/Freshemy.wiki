@@ -40,15 +40,11 @@ This API will select the basic information of the author (their course list) or 
 
                                 "title": string,
 
+                                "thumbnail": string,
+
                                 "summary": string,
 
-                                "rate": number
-
-                                "author": string
-
-                                "category": array
-
-                                "number_section": number,
+                                "rating": number
 
                                 "slug": string,
 
