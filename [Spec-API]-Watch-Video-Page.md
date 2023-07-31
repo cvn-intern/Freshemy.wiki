@@ -1,14 +1,14 @@
 # **Watch Video Page API**
 
-## **Watch Video Page**
+## **Course detail**
 
 ### **Summary** : 
 
-This API will select the section, lesson of the course
+This API will select the details of the course
 
 ### **Endpoint** :
 
-- GET: _/api/courses/learn/{slug}_
+- GET: _/api/courses/{slug}_
 
 ### **Request Query** :
 
@@ -35,6 +35,22 @@ This API will select the section, lesson of the course
                 "slug": string,
 
                 "title": string,
+                
+                "thumbnail": string,
+
+                "categories":[
+
+                                {
+
+                                    "id": number
+
+                                    "title": string
+
+                                 }
+
+                             ]
+
+                "summary": string,
 
                 "author":{
 
@@ -45,6 +61,12 @@ This API will select the section, lesson of the course
                             "id": number
 
                          },
+
+                "ratings": number,
+
+                "thumbnail": string,
+
+                "description": string,
 
                 "sections":[
 
@@ -66,6 +88,12 @@ This API will select the section, lesson of the course
 
                            ],
 
+                "created_at": string,
+
+                "updated_at": string,
+
+                "status": boolean
+
             }
 
 }
@@ -85,7 +113,7 @@ This API will select the section, lesson of the course
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Get data successfully | Get course section, lesson data successfully, return data|
+| 200| Get data successfully | Get course detail data successfully, return data|
 | 400| Bad request | Bad request |
-| 404| Can't find requested resource| Course section, lesson data doesn't exist in the database |
+| 404| Can't find requested resource| Course detail data doesn't exist in the database |
 | 500| Internal Server | Server is down |
