@@ -48,6 +48,7 @@ Search for the course you've signed up for
                 "courses":[
 
                             {
+                                "thumbnail": string,
 
                                 "id": number,
 
