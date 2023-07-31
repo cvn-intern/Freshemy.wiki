@@ -50,7 +50,29 @@ This API will select the basic information of the author (their course list) or 
 
                                 "number_section": number,
 
-                                "slug": string
+                                "slug": string,
+
+                                "courses_categories": [
+                                
+                                       {
+                                        
+                                        "id": number,
+                                          
+                                        "course_id": number,
+
+                                        "category_id": number,
+                                        
+                                        "category": {
+ 
+                                              "id": number,
+
+                                              "title": string
+
+                                           }
+
+                                       }
+
+                                 ]
 
                             }
 
