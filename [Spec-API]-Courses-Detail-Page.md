@@ -35,6 +35,8 @@ This API will select the details of the course
                 "slug": string,
 
                 "title": string,
+                
+                "thumbnail": string,
 
                 "categories":[
 
