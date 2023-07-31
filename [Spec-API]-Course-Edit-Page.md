@@ -1,6 +1,6 @@
 # **Course Edit Page API**
 
-## **Edit thumbnail**
+## **Post thumbnail to cloudinary**
 
 ### **Summary** : 
 
@@ -35,7 +35,20 @@ This API will upload image to cloudinary
 
         "message": string,
 
-        "status_code": number
+        "status_code": number,
+
+        "data": {
+
+                "public_id":string,
+
+                "width": number,
+
+                "height": number,
+
+                "url": string,
+
+                "secure_url": string                
+        }
     }
 ```
 - Failure:
