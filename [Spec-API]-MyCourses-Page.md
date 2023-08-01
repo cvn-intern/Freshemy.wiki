@@ -57,11 +57,28 @@ This API is used to search your own courses
 
                         "thumbnail": string,
 
-                        "rate": number
+                        "ratings": number
 
-                        "author": string
+                        "author": {
+                        
+                                "first_name":string,
 
-                        "category": array
+                                "last_name":string,
+
+                                "id": number
+                        },
+
+                        "categories":[
+
+                                        {
+
+                                            "id": number,
+
+                                            "title": string,
+
+                                        }
+
+                        ],
 
                         "number_section": number,
 
