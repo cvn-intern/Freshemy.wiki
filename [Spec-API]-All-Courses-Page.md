@@ -17,7 +17,7 @@ This API will select and then filter, sort, and search based on the params passe
 | pageIndex| number | true | page index to get data |
 | keyword | string | false | keywords to search |
 | category | int | false | category id to filter |
-| sortBy| string | false | keywords to sort (newest, attendee) |
+| sortBy| string | false | keywords to sort (newest, attendees) |
 | rating | number | false | rating score to filter |
 
 ### **Response** :
