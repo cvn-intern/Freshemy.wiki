@@ -56,11 +56,28 @@ Search for the course you've signed up for
 
                                 "summary": string,
 
-                                "rate": number
+                                "author": {
 
-                                "author": string
+                                            "first_name":string,
 
-                                "category": array
+                                            "last_name":string,
+
+                                            "id":number
+
+                                }
+
+                                "ratings": number,
+
+                                "categories":[
+
+                                        {
+
+                                            "id": number,
+
+                                            "title": string,
+
+                                        }
+                                ],
 
                                 "number_section": number,
 
