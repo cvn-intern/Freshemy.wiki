@@ -32,9 +32,17 @@ This API will select the top 10 most registered courses
 
                         "thumbnail": string,
 
-                        "author": string,
+                        "author": {
 
-                        "rate": number,
+                                 "first_name":string,
+
+                                 "last_name":string,
+
+                                 "id":number
+
+                        }
+
+                        "ratings": number,
 
                         "categories":[
 
