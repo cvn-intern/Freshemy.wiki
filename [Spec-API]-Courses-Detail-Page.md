@@ -126,7 +126,7 @@ This API will select the course ratings
 
 ### **Endpoint** :
 
-- GET: _/api/courses/{slug}/ratings?pageIndex={page\_index}_
+- GET: _/api/courses/{slug}/ratings?page_index={page\_index}_
 
 ### **Request Query** :
 
