@@ -162,6 +162,8 @@ This API will select the course ratings
 
                                     {
 
+                                        "id":number                                        
+
                                         "url_avatar": string,
 
                                         "content": string,
@@ -172,7 +174,9 @@ This API will select the course ratings
 
                                         "first_name": string,
 
-                                        "last_name": string
+                                        "last_name": string,
+
+                                        "user_id":number
 
                                     }
 
