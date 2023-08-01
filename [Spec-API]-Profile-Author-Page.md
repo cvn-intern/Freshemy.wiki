@@ -47,28 +47,16 @@ This API will select the basic information of the author (their course list) or 
                                 "rating": number
 
                                 "slug": string,
-
-                                "courses_categories": [
-                                
-                                       {
                                         
-                                        "id": number,
-                                          
-                                        "course_id": number,
-
-                                        "category_id": number,
-                                        
-                                        "category": {
+                                "categories": [
+                                          {
  
                                               "id": number,
 
                                               "title": string
 
-                                           }
-
-                                       }
-
-                                 ]
+                                          }
+                                ]
 
                             }
 
