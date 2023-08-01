@@ -261,7 +261,7 @@ This API will register the course for the user
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Subscribe successfully | Subscribe course successfully |
+| 201| Subscribe successfully | Subscribe course successfully |
 | 400| Bad request | Bad request |
 | 400| Course id is required |  Course id in request body is missing  |
 | 400| Course id must be a number | Course id in request body is not a number |
@@ -387,7 +387,7 @@ This API will rate the course and comment
 ### **Status code** :
 | Status code | Message | Description|
 | --- | --- | --- |
-| 200| Rate successfully | Rate course successfully|
+| 201| Rate successfully | Rate course successfully|
 | 400| Validation failed | Request body field missing|
 | 401| You don't have authorization| Unauthorized to rate course |
 | 500| Internal Server | Server is down |
