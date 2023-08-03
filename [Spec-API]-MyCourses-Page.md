@@ -8,7 +8,7 @@ This API is used to search your own courses
 
 ### **Endpoint** :
 
-- GET: _/api/courses/search-my-courses?pageIndex={page\_index}&keyword={keyword}_
+- GET: _/api/courses/search-my-courses?page_index={page\_index}&keyword={keyword}_
 
 ### **Header :**
 
